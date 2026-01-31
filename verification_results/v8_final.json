@@ -1,0 +1,2691 @@
+{
+  "version": "v8_final",
+  "timestamp": "2026-01-19T20:48:50.501263",
+  "metrics": {
+    "overall_accuracy": 97.61904761904762,
+    "weighted_accuracy": 97.59398496240601,
+    "keyword_accuracy": 88.57142857142857,
+    "field_accuracy": {
+      "product_type": 94.28571428571428,
+      "theme_category": 97.14285714285714,
+      "occasion": 97.14285714285714,
+      "demographic": 97.14285714285714,
+      "non_party_flag": 100.0,
+      "identifier": 100.0
+    },
+    "priority_accuracy": {
+      "critical": 97.61904761904762,
+      "medium": 97.61904761904762
+    }
+  },
+  "results": {
+    "total_keywords": 35,
+    "matched_keywords": 31,
+    "field_results": {
+      "product_type": {
+        "correct": 33,
+        "total": 35
+      },
+      "theme_category": {
+        "correct": 34,
+        "total": 35
+      },
+      "occasion": {
+        "correct": 34,
+        "total": 35
+      },
+      "demographic": {
+        "correct": 34,
+        "total": 35
+      },
+      "non_party_flag": {
+        "correct": 35,
+        "total": 35
+      },
+      "identifier": {
+        "correct": 35,
+        "total": 35
+      }
+    },
+    "priority_results": {
+      "critical": {
+        "correct": 123,
+        "total": 126
+      },
+      "medium": {
+        "correct": 82,
+        "total": 84
+      },
+      "low": {
+        "correct": 0,
+        "total": 0
+      }
+    },
+    "per_keyword": [
+      {
+        "keyword": "party napkins",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "chair covers for party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "2026 party glasses",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "New Year",
+            "actual": "New Year",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "2026",
+            "actual": "2026",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party balloons",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Balloons",
+            "actual": "Balloons",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party light",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Lighting",
+            "actual": "Lighting",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party blowers for kids",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Noisemakers",
+            "actual": "Noisemakers",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Kids (General)",
+            "actual": "Kids (General)",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "adult party favors",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Adults",
+            "actual": "Adults",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party tray",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Serving Equipment",
+            "actual": "Serving Equipment",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "glow party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Glow/Neon",
+            "actual": "Theme - Glow/Neon",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "glow",
+            "actual": "glow",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party games for adults and family",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Games",
+            "actual": "Games",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "food labels for party buffet",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "cylinder stands for party",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Misc Novelty",
+            "match": false
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party game",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Games",
+            "actual": "Games",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party accessories",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Apparel - Other",
+            "match": false
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party wings",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party top",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Tops",
+            "actual": "Apparel - Tops",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party garlands",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party packs",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "mask for masquerade party",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Other",
+            "actual": "masquerade",
+            "match": false
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "masquerade",
+            "actual": "masquerade",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party bags",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party favors",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "stranger things party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Licensed IP - TV/Movie",
+            "actual": "Licensed IP - TV/Movie",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "stranger things",
+            "actual": "stranger things",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "mario party jamboree",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Entertainment",
+            "actual": "Non-Party: Entertainment",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "jbl party box",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Brand",
+            "actual": "Non-Party: Brand",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "sausage party",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Entertainment",
+            "actual": "Non-Party: Entertainment",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "friskies party mix cat treats",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Brand",
+            "actual": "Non-Party: Brand",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "pink party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Color",
+            "actual": "Color",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "pink",
+            "actual": "pink",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "disco party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Era/Decade",
+            "actual": "Era/Decade",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "disco",
+            "actual": "disco",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "glow in the dark party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Glow/Neon",
+            "actual": "Theme - Glow/Neon",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "glow in the dark",
+            "actual": "glow in the dark",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "sweet 16 party decorations",
+        "priority": "medium",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Milestone Birthday",
+            "actual": "Birthday",
+            "match": false
+          },
+          "demographic": {
+            "expected": "Teens",
+            "actual": "Kids (Age-Specific)",
+            "match": false
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "sweet 16",
+            "actual": "sweet 16",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "tea party set",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Activity",
+            "actual": "Theme - Activity",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Kids (General)",
+            "actual": "Kids (General)",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "tea party",
+            "actual": "tea party",
+            "match": true
+          }
+        }
+      }
+    ],
+    "failures": [
+      {
+        "keyword": "cylinder stands for party",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Misc Novelty",
+            "match": false
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party accessories",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Apparel - Other",
+            "match": false
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "mask for masquerade party",
+        "priority": "critical",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Other",
+            "actual": "masquerade",
+            "match": false
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "masquerade",
+            "actual": "masquerade",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "sweet 16 party decorations",
+        "priority": "medium",
+        "status": "FAIL",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Milestone Birthday",
+            "actual": "Birthday",
+            "match": false
+          },
+          "demographic": {
+            "expected": "Teens",
+            "actual": "Kids (Age-Specific)",
+            "match": false
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "sweet 16",
+            "actual": "sweet 16",
+            "match": true
+          }
+        }
+      }
+    ],
+    "successes": [
+      {
+        "keyword": "party napkins",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "chair covers for party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "2026 party glasses",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "New Year",
+            "actual": "New Year",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "2026",
+            "actual": "2026",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party balloons",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Balloons",
+            "actual": "Balloons",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party light",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Lighting",
+            "actual": "Lighting",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party blowers for kids",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Noisemakers",
+            "actual": "Noisemakers",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Kids (General)",
+            "actual": "Kids (General)",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "adult party favors",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Adults",
+            "actual": "Adults",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party tray",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Serving Equipment",
+            "actual": "Serving Equipment",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "glow party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Glow/Neon",
+            "actual": "Theme - Glow/Neon",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "glow",
+            "actual": "glow",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party games for adults and family",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Games",
+            "actual": "Games",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "food labels for party buffet",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party game",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Games",
+            "actual": "Games",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party wings",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Other",
+            "actual": "Apparel - Other",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party top",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Apparel - Tops",
+            "actual": "Apparel - Tops",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party garlands",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party packs",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party bags",
+        "priority": "critical",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party favors",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Favors",
+            "actual": "Favors",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "stranger things party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Licensed IP - TV/Movie",
+            "actual": "Licensed IP - TV/Movie",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "stranger things",
+            "actual": "stranger things",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "mario party jamboree",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Entertainment",
+            "actual": "Non-Party: Entertainment",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "jbl party box",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Brand",
+            "actual": "Non-Party: Brand",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "sausage party",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Entertainment",
+            "actual": "Non-Party: Entertainment",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "friskies party mix cat treats",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "occasion": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "demographic": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Non-Party: Brand",
+            "actual": "Non-Party: Brand",
+            "match": true
+          },
+          "identifier": {
+            "expected": "",
+            "actual": "",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "pink party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Color",
+            "actual": "Color",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "pink",
+            "actual": "pink",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "disco party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Era/Decade",
+            "actual": "Era/Decade",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "disco",
+            "actual": "disco",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "glow in the dark party supplies",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Glow/Neon",
+            "actual": "Theme - Glow/Neon",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Generic/All Ages",
+            "actual": "Generic/All Ages",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "glow in the dark",
+            "actual": "glow in the dark",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "bachelorette party decorations",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Decorations",
+            "actual": "Decorations",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Bachelorette",
+            "actual": "Bachelorette",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Women",
+            "actual": "Women",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "bachelorette",
+            "actual": "bachelorette",
+            "match": true
+          }
+        }
+      },
+      {
+        "keyword": "tea party set",
+        "priority": "medium",
+        "status": "PASS",
+        "fields": {
+          "product_type": {
+            "expected": "Supplies",
+            "actual": "Supplies",
+            "match": true
+          },
+          "theme_category": {
+            "expected": "Theme - Activity",
+            "actual": "Theme - Activity",
+            "match": true
+          },
+          "occasion": {
+            "expected": "Generic",
+            "actual": "Generic",
+            "match": true
+          },
+          "demographic": {
+            "expected": "Kids (General)",
+            "actual": "Kids (General)",
+            "match": true
+          },
+          "non_party_flag": {
+            "expected": "Party Product",
+            "actual": "Party Product",
+            "match": true
+          },
+          "identifier": {
+            "expected": "tea party",
+            "actual": "tea party",
+            "match": true
+          }
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "improvements": 21,
+    "regressions": 1,
+    "improvement_keywords": [
+      "party napkins",
+      "chair covers for party",
+      "2026 party glasses",
+      "party balloons",
+      "party light",
+      "party blowers for kids",
+      "adult party favors",
+      "party tray",
+      "glow party",
+      "bachelorette party",
+      "party games for adults and family",
+      "food labels for party buffet",
+      "cylinder stands for party",
+      "party game",
+      "bachelorette party accessories",
+      "party wings",
+      "party top",
+      "party garlands",
+      "party packs",
+      "mask for masquerade party",
+      "party bags"
+    ],
+    "regression_keywords": [
+      "sweet 16 party decorations"
+    ]
+  }
+}

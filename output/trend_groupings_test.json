@@ -1,0 +1,399 @@
+{
+  "birthday_trends": [
+    {
+      "trend_name": "Sweet 16 Celebration",
+      "keywords": [
+        "sweet 16 party decorations boy",
+        "sweet 16 party supplies",
+        "sweet 16 party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Emerging trend for Sweet 16 parties with a focus on both genders, indicating a growing market for inclusive and diverse party themes."
+    }
+  ],
+  "bachelorette_bridal_trends": [
+    {
+      "trend_name": "Mamma Mia Bachelorette",
+      "keywords": [
+        "mama mia bachelorette party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Capitalizes on the popularity of the Mamma Mia musical and movie, offering a fun and vibrant theme for bachelorette parties."
+    },
+    {
+      "trend_name": "Love Island Bachelorette",
+      "keywords": [
+        "love island bachelorette party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Inspired by the hit reality TV show, this theme is perfect for fans looking to recreate the show's fun and flirty atmosphere."
+    },
+    {
+      "trend_name": "Witch Bachelorette",
+      "keywords": [
+        "witch bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A mystical and magical theme using purples, blacks, and mystical imagery, appealing to those looking for a unique bachelorette experience."
+    },
+    {
+      "trend_name": "Til Death Do Us Party",
+      "keywords": [
+        "til death do us party bachelorette"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A playful take on the 'til death do us part' phrase, this theme is perfect for those looking to add a bit of humor to their celebrations."
+    },
+    {
+      "trend_name": "Final Fiesta",
+      "keywords": [
+        "final fiesta bachelorette party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "A vibrant and colorful theme inspired by Mexican fiestas, perfect for lively and festive bachelorette parties."
+    },
+    {
+      "trend_name": "Same Hole Forever",
+      "keywords": [
+        "same hole forever bachelor party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A humorous and cheeky theme for bachelor parties, playing on the concept of lifelong commitment."
+    },
+    {
+      "trend_name": "Goth Bachelorette",
+      "keywords": [
+        "goth bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A dark and edgy theme for bachelorette parties, appealing to those with a gothic aesthetic."
+    },
+    {
+      "trend_name": "Golf Bachelor Party",
+      "keywords": [
+        "golf bachelor party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A theme centered around golf, perfect for bachelor parties looking to incorporate a sporty element."
+    },
+    {
+      "trend_name": "I Do BBQ",
+      "keywords": [
+        "i do bbq decorations for engagement party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "A casual and fun theme for engagement parties, combining the celebration of love with a classic BBQ."
+    },
+    {
+      "trend_name": "Engagement Party",
+      "keywords": [
+        "engagement party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: ESTABLISHED_DEMAND. Represents 5 search variants"
+    },
+    {
+      "trend_name": "Engagement Party",
+      "keywords": [
+        "plastic engagement rings for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Engagement Party",
+      "keywords": [
+        "engagement party photo backdrops"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Engagement Party Gifts For Couples",
+      "keywords": [
+        "engagement party gifts for couples"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.9). RISING tier keyword. Trend name derived from keyword"
+    }
+  ],
+  "emerging_new_trends": [],
+  "kids_party_trends": [
+    {
+      "trend_name": "Onederland Party",
+      "keywords": [
+        "onederland party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Popular first birthday theme with whimsical and winter elements."
+    },
+    {
+      "trend_name": "Winter Onederland Party",
+      "keywords": [
+        "winter onederland party favors",
+        "winter onederland party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Seasonal twist on the Onederland theme, perfect for winter birthdays."
+    },
+    {
+      "trend_name": "Oneder the Sea Party",
+      "keywords": [
+        "oneder the sea party decorations boy"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Underwater-themed first birthday party with a playful twist."
+    },
+    {
+      "trend_name": "Young Wild and Three Party",
+      "keywords": [
+        "young wild and three party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Fun and adventurous theme for a third birthday celebration."
+    }
+  ],
+  "general_party_trends": [],
+  "licensed_ip_trends": [],
+  "color_story_trends": [
+    {
+      "trend_name": "Pink Bow Party",
+      "keywords": [
+        "pink bow party favors",
+        "pink bow party plates",
+        "pink bow party favor bags",
+        "pink bow themed party decorations",
+        "pink bow party decor"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Emerging trend with a strong cohesive visual identity centered around pink bows, suitable for various occasions."
+    },
+    {
+      "trend_name": "Lavender Party",
+      "keywords": [
+        "lavender plates for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Lavender is a popular color choice for elegant and calming party themes."
+    },
+    {
+      "trend_name": "Red Party",
+      "keywords": [
+        "red party accessories",
+        "red party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Red is a classic color for bold and vibrant party themes."
+    },
+    {
+      "trend_name": "Pastel Party",
+      "keywords": [
+        "pastel party streamers",
+        "pastel party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Pastel colors are popular for soft, whimsical party themes."
+    },
+    {
+      "trend_name": "Sage Green Party",
+      "keywords": [
+        "sage green party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Sage green is a trending color for earthy and natural-themed parties."
+    },
+    {
+      "trend_name": "Orange Party",
+      "keywords": [
+        "orange party decorations",
+        "orange party streamers"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Orange is a vibrant color choice, often used for autumn or tropical themes."
+    },
+    {
+      "trend_name": "Teal and Orange Party",
+      "keywords": [
+        "teal and orange party decorations",
+        "orange and teal party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "This color combination is gaining popularity for its bold and energetic vibe."
+    },
+    {
+      "trend_name": "Burgundy and Gold Party",
+      "keywords": [
+        "burgundy and gold party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Burgundy and gold create a luxurious and elegant party atmosphere."
+    },
+    {
+      "trend_name": "Mint Green Party",
+      "keywords": [
+        "mint green party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Mint green is a fresh and trendy color for spring and summer parties."
+    },
+    {
+      "trend_name": "Gold Party",
+      "keywords": [
+        "gold party tops",
+        "gold accessories party",
+        "gold party woo balloons",
+        "gold party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Gold is a timeless choice for glamorous and celebratory themes."
+    },
+    {
+      "trend_name": "Silver Party",
+      "keywords": [
+        "silver tops for women party",
+        "party woo silver balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Silver is often used for sophisticated and modern party themes."
+    },
+    {
+      "trend_name": "Pink Party",
+      "keywords": [
+        "pink party plates and napkins",
+        "pink party decorations",
+        "pink party woo balloons",
+        "pink plates for party",
+        "pink party plates",
+        "pink party favors",
+        "pink decorations for party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Pink remains a popular choice for feminine and playful party themes."
+    },
+    {
+      "trend_name": "Black Party",
+      "keywords": [
+        "black bow party",
+        "black party decorations",
+        "black party plates set"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Black is a versatile color for chic and sophisticated party themes."
+    },
+    {
+      "trend_name": "Blue Party",
+      "keywords": [
+        "blue party woo balloons",
+        "blue party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Blue is a calming and classic color choice for various party themes."
+    },
+    {
+      "trend_name": "Red and Cheetah Party",
+      "keywords": [
+        "red and cheetah party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "A bold and unique combination for adventurous party themes."
+    },
+    {
+      "trend_name": "Pink and Sage Green Party",
+      "keywords": [
+        "pink and sage green party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "A trendy and harmonious color combination for modern party themes."
+    },
+    {
+      "trend_name": "Olive Green Party",
+      "keywords": [
+        "olive green party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Olive green is gaining popularity for rustic and nature-inspired themes."
+    },
+    {
+      "trend_name": "Blue and Gold Party",
+      "keywords": [
+        "blue and gold party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A classic and elegant color combination for formal events."
+    },
+    {
+      "trend_name": "Red and Black Party",
+      "keywords": [
+        "red and black party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A bold and dramatic color combination for striking party themes."
+    },
+    {
+      "trend_name": "Iridescent Party",
+      "keywords": [
+        "iridescent party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Iridescent themes are popular for futuristic and magical parties."
+    },
+    {
+      "trend_name": "Purple Party",
+      "keywords": [
+        "purple party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Purple is a rich and regal color choice for elegant party themes."
+    },
+    {
+      "trend_name": "Black and Gold Party",
+      "keywords": [
+        "black and gold party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A timeless and sophisticated color combination for upscale events."
+    }
+  ],
+  "aesthetic_motif_trends": [],
+  "other_misc_trends": []
+}

@@ -1,0 +1,36 @@
+keyword,expected_product_type,expected_theme_category,expected_occasion,expected_demographic,expected_non_party_flag,expected_identifier,priority,notes,product_type,theme_category,occasion,demographic,non_party_flag,identifier
+party napkins,Supplies,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Supplies,Generic,Generic,Generic/All Ages,Party Product,
+chair covers for party,Decorations,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Decorations,Generic,Generic,Generic/All Ages,Party Product,
+2026 party glasses,Apparel - Other,Generic,New Year,Generic/All Ages,Party Product,2026,critical,v3 incorrectly flagged as Non-Party,Apparel - Other,Generic,New Year,Generic/All Ages,Party Product,2026
+party balloons,Balloons,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 identifier was 'balloons' - should be empty,Balloons,Generic,Generic,Generic/All Ages,Party Product,
+party light,Lighting,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 identifier was 'light' - should be empty,Lighting,Generic,Generic,Generic/All Ages,Party Product,
+party blowers for kids,Noisemakers,Generic,Generic,Kids (General),Party Product,,critical,v3 identifier was 'kids' - should be empty (demographic),Noisemakers,Generic,Generic,Kids (General),Party Product,
+adult party favors,Favors,Generic,Generic,Adults,Party Product,,critical,v3 identifier was 'adult' - should be empty (demographic),Favors,Generic,Generic,Adults,Party Product,
+party tray,Serving Equipment,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Serving Equipment,Generic,Generic,Generic/All Ages,Party Product,
+glow party,Supplies,Theme - Glow/Neon,Generic,Generic/All Ages,Party Product,glow,critical,v3 incorrectly flagged as Non-Party,Supplies,Theme - Glow/Neon,Generic,Generic/All Ages,Party Product,glow
+bachelorette party,Supplies,Generic,Bachelorette,Women,Party Product,bachelorette,critical,v3 incorrectly flagged as Non-Party,Supplies,Generic,Bachelorette,Women,Party Product,bachelorette
+party games for adults and family,Games,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Games,Generic,Generic,Generic/All Ages,Party Product,
+food labels for party buffet,Supplies,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Supplies,Generic,Generic,Generic/All Ages,Party Product,
+cylinder stands for party,Decorations,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Decorations,Generic,Generic,Generic/All Ages,Party Product,
+party game,Games,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 incorrectly flagged as Non-Party,Games,Generic,Generic,Generic/All Ages,Party Product,
+bachelorette party accessories,Supplies,Generic,Bachelorette,Women,Party Product,bachelorette,critical,v3 had N/A product_type,Apparel - Other,Generic,Bachelorette,Women,Party Product,bachelorette
+party wings,Apparel - Other,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 had N/A product_type,Apparel - Other,Generic,Generic,Generic/All Ages,Party Product,
+party top,Apparel - Tops,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 had N/A product_type,Apparel - Tops,Generic,Generic,Generic/All Ages,Party Product,
+party garlands,Decorations,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 had N/A product_type,Decorations,Generic,Generic,Generic/All Ages,Party Product,
+party packs,Supplies,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 had N/A product_type,Supplies,Generic,Generic,Generic/All Ages,Party Product,
+mask for masquerade party,Apparel - Other,Theme - Other,Generic,Generic/All Ages,Party Product,masquerade,critical,v3 had N/A product_type,Apparel - Other,Theme - Other,Generic,Generic/All Ages,Party Product,masquerade
+party bags,Favors,Generic,Generic,Generic/All Ages,Party Product,,critical,v3 had N/A product_type,Favors,Generic,Generic,Generic/All Ages,Party Product,
+party favors,Favors,Generic,Generic,Generic/All Ages,Party Product,,medium,Regression protection - basic case,Favors,Generic,Generic,Generic/All Ages,Party Product,
+party decorations,Decorations,Generic,Generic,Generic/All Ages,Party Product,,medium,Regression protection - basic case,Decorations,Generic,Generic,Generic/All Ages,Party Product,
+party supplies,Supplies,Generic,Generic,Generic/All Ages,Party Product,,medium,Regression protection - basic case,Supplies,Generic,Generic,Generic/All Ages,Party Product,
+stranger things party supplies,Supplies,Licensed IP - TV/Movie,Generic,Generic/All Ages,Party Product,stranger things,medium,Regression protection - licensed IP,Supplies,Licensed IP - TV/Movie,Generic,Generic/All Ages,Party Product,stranger things
+mario party jamboree,,,,,Non-Party: Entertainment,,medium,Regression protection - Non-Party video game,N/A,N/A,N/A,N/A,Non-Party: Entertainment,N/A
+jbl party box,,,,,Non-Party: Brand,,medium,Regression protection - Non-Party brand,N/A,N/A,N/A,N/A,Non-Party: Brand,N/A
+sausage party,,,,,Non-Party: Entertainment,,medium,Regression protection - Non-Party movie,N/A,N/A,N/A,N/A,Non-Party: Entertainment,N/A
+friskies party mix cat treats,,,,,Non-Party: Brand,,medium,Regression protection - Non-Party brand,N/A,N/A,N/A,N/A,Non-Party: Brand,N/A
+pink party decorations,Decorations,Color,Generic,Generic/All Ages,Party Product,pink,medium,Regression protection - color theme,Decorations,Color,Generic,Generic/All Ages,Party Product,pink
+disco party decorations,Decorations,Era/Decade,Generic,Generic/All Ages,Party Product,disco,medium,Regression protection - era theme,Decorations,Era/Decade,Generic,Generic/All Ages,Party Product,disco
+glow in the dark party supplies,Supplies,Theme - Glow/Neon,Generic,Generic/All Ages,Party Product,glow in the dark,medium,Regression protection - glow theme,Supplies,Theme - Glow/Neon,Generic,Generic/All Ages,Party Product,glow in the dark
+sweet 16 party decorations,Decorations,Generic,Milestone Birthday,Teens,Party Product,sweet 16,medium,Regression protection - milestone occasion,Decorations,Generic,Milestone Birthday,Generic/All Ages,Party Product,sweet 16
+bachelorette party decorations,Decorations,Generic,Bachelorette,Women,Party Product,bachelorette,medium,Regression protection - bachelorette occasion,Decorations,Generic,Bachelorette,Women,Party Product,bachelorette
+tea party set,Supplies,Theme - Activity,Generic,Kids (General),Party Product,tea party,medium,Regression protection - activity theme,Supplies,Theme - Activity,Generic,Kids (General),Party Product,tea party

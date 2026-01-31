@@ -1,0 +1,1262 @@
+[
+  {
+    "model": "gpt-4o-2024-05-13",
+    "time": 6.065896987915039,
+    "issues_count": 10,
+    "issues": [
+      {
+        "type": "duplicate_keyword",
+        "description": "Keyword 'baseball party' appears in multiple trends",
+        "affected_trends": [
+          "Baseball Party",
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "emerging_new_trends",
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a reality TV show",
+        "affected_trends": [
+          "Love Island Bachelorette"
+        ],
+        "affected_categories": [
+          "bachelorette_bridal_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a reality TV show",
+        "affected_trends": [
+          "Survivor Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a movie",
+        "affected_trends": [
+          "Happy Gilmore Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a commercial brand",
+        "affected_trends": [
+          "Taco Bell Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a YouTube channel",
+        "affected_trends": [
+          "Gracie's Corner Party"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a K-Pop group",
+        "affected_trends": [
+          "K-Pop Demon Hunters Party"
+        ],
+        "affected_categories": [
+          "emerging_new_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Multiple distinct cultures in one trend",
+        "affected_trends": [
+          "Cultural Fiesta"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Multiple distinct sports in one trend",
+        "affected_trends": [
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "misclassification",
+        "description": "Age-specific theme in wrong category",
+        "affected_trends": [
+          "Rose Gold Sweet 16"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      }
+    ],
+    "licensed_ip_count": 7,
+    "cultural_fiesta_exists": false,
+    "sports_party_exists": false,
+    "has_luau_split": false,
+    "has_fiesta_split": false,
+    "has_western_split": false,
+    "has_soccer_split": false,
+    "has_baseball_split": false,
+    "has_football_split": false,
+    "corrected_trends": {
+      "birthday_trends": [
+        {
+          "trend_name": "Rose Gold Sweet 16",
+          "keywords": [
+            "rose gold sweet 16 party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Sweet 16 theme"
+        }
+      ],
+      "bachelorette_bridal_trends": [
+        {
+          "trend_name": "Final Fiesta",
+          "keywords": [
+            "final fiesta bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "A lively, colorful theme"
+        }
+      ],
+      "emerging_new_trends": [
+        {
+          "trend_name": "Baseball Party",
+          "keywords": [
+            "baseball bags party favors",
+            "baseball party plates and napkins"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed"
+        }
+      ],
+      "kids_party_trends": [
+        {
+          "trend_name": "Squishmallow Party",
+          "keywords": [
+            "squishmallow party decorations",
+            "squishmallow birthday party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Kids party theme based on popular plush toys"
+        }
+      ],
+      "general_party_trends": [
+        {
+          "trend_name": "Retirement Celebration",
+          "keywords": [
+            "retirement party decorations",
+            "happy retirement banner"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Retirement party theme"
+        }
+      ],
+      "licensed_ip_trends": [
+        {
+          "trend_name": "Love Island Bachelorette",
+          "keywords": [
+            "love island bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "notes": "Inspired by the popular reality TV show",
+          "adjacent_opportunity": "Tropical paradise, beach party themes"
+        },
+        {
+          "trend_name": "Survivor Party",
+          "keywords": [
+            "survivor party decorations",
+            "survivor themed party"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "notes": "Adventure/competition theme",
+          "adjacent_opportunity": "Outdoor adventure, team-building themes"
+        },
+        {
+          "trend_name": "Happy Gilmore Party",
+          "keywords": [
+            "happy gilmore party decorations",
+            "happy gilmore golf party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "notes": "Golf comedy theme",
+          "adjacent_opportunity": "Golf party, sports comedy themes"
+        },
+        {
+          "trend_name": "Taco Bell Party",
+          "keywords": [
+            "taco bell party decorations",
+            "taco bell themed party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "notes": "Fast food themed party",
+          "adjacent_opportunity": "Mexican food party, fast food themes"
+        },
+        {
+          "trend_name": "Gracie's Corner Party",
+          "keywords": [
+            "gracies corner party decorations",
+            "gracie's corner birthday party"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "Kids party theme",
+          "adjacent_opportunity": "Educational kids party, animated character themes"
+        },
+        {
+          "trend_name": "K-Pop Demon Hunters Party",
+          "keywords": [
+            "kpop demon hunters party favors",
+            "kpop demon hunters party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "K-Pop themed",
+          "adjacent_opportunity": "Anime party, K-Pop music themes"
+        },
+        {
+          "trend_name": "Frozen Princess Party",
+          "keywords": [
+            "frozen birthday party",
+            "elsa party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "High demand for Frozen",
+          "adjacent_opportunity": "Ice princess, winter wonderland, snowflake themes"
+        }
+      ],
+      "color_story_trends": [],
+      "aesthetic_motif_trends": [],
+      "other_misc_trends": [],
+      "cultural_trends": [
+        {
+          "trend_name": "Luau Party",
+          "keywords": [
+            "luau party decorations",
+            "hawaiian party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Hawaiian themed party"
+        },
+        {
+          "trend_name": "Fiesta Party",
+          "keywords": [
+            "fiesta party decorations",
+            "mexican party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Mexican themed party"
+        },
+        {
+          "trend_name": "Nautical Party",
+          "keywords": [
+            "nautical party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Nautical themed party"
+        },
+        {
+          "trend_name": "Western Party",
+          "keywords": [
+            "western party decorations",
+            "cowboy party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Western themed party"
+        }
+      ],
+      "sports_trends": [
+        {
+          "trend_name": "Soccer Party",
+          "keywords": [
+            "soccer party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Soccer themed party"
+        },
+        {
+          "trend_name": "Football Party",
+          "keywords": [
+            "football party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Football themed party"
+        },
+        {
+          "trend_name": "Basketball Party",
+          "keywords": [
+            "basketball party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Basketball themed party"
+        },
+        {
+          "trend_name": "Volleyball Party",
+          "keywords": [
+            "volleyball party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Volleyball themed party"
+        }
+      ]
+    },
+    "success": true
+  },
+  {
+    "model": "gpt-5-mini",
+    "time": 87.3275740146637,
+    "issues_count": 5,
+    "issues": [
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a licensed IP (TV show / brand / creator / K-Pop) but was not placed in licensed_ip_trends.",
+        "affected_trends": [
+          "Love Island Bachelorette",
+          "K-Pop Demon Hunters Party",
+          "Gracie's Corner Party",
+          "Squishmallow Party",
+          "Survivor Party",
+          "Happy Gilmore Party",
+          "Taco Bell Party"
+        ],
+        "affected_categories": [
+          "bachelorette_bridal_trends",
+          "emerging_new_trends",
+          "kids_party_trends",
+          "kids_party_trends",
+          "general_party_trends",
+          "general_party_trends",
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "A single trend groups multiple distinct cultural themes; these should be split into specific trends for clarity and targeting.",
+        "affected_trends": [
+          "Cultural Fiesta"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "A single trend groups multiple distinct sports; these should be split into sport-specific trends.",
+        "affected_trends": [
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "misclassification",
+        "description": "Age-specific theme placed in an incorrect category; Sweet 16 is a birthday trend, not a general kids trend.",
+        "affected_trends": [
+          "Rose Gold Sweet 16"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      },
+      {
+        "type": "misclassification",
+        "description": "Sport-specific trend listed under emerging_new_trends; sports parties belong in general_party_trends.",
+        "affected_trends": [
+          "Baseball Party"
+        ],
+        "affected_categories": [
+          "emerging_new_trends"
+        ]
+      }
+    ],
+    "licensed_ip_count": 8,
+    "cultural_fiesta_exists": false,
+    "sports_party_exists": false,
+    "has_luau_split": true,
+    "has_fiesta_split": true,
+    "has_western_split": true,
+    "has_soccer_split": true,
+    "has_baseball_split": true,
+    "has_football_split": true,
+    "corrected_trends": {
+      "birthday_trends": [
+        {
+          "trend_name": "Rose Gold Sweet 16",
+          "keywords": [
+            "rose gold sweet 16 party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Sweet 16 theme"
+        }
+      ],
+      "bachelorette_bridal_trends": [
+        {
+          "trend_name": "Final Fiesta",
+          "keywords": [
+            "final fiesta bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "A lively, colorful theme"
+        }
+      ],
+      "emerging_new_trends": [],
+      "kids_party_trends": [],
+      "general_party_trends": [
+        {
+          "trend_name": "Retirement Celebration",
+          "keywords": [
+            "retirement party decorations",
+            "happy retirement banner"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Retirement party theme"
+        },
+        {
+          "trend_name": "Luau / Hawaiian Party",
+          "keywords": [
+            "luau party decorations",
+            "hawaiian party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Hawaiian / luau cultural celebration theme"
+        },
+        {
+          "trend_name": "Mexican / Fiesta Party",
+          "keywords": [
+            "fiesta party decorations",
+            "mexican party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Mexican fiesta cultural celebration theme"
+        },
+        {
+          "trend_name": "Western / Cowboy Party",
+          "keywords": [
+            "western party decorations",
+            "cowboy party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Western / cowboy themed celebration"
+        },
+        {
+          "trend_name": "Nautical Party",
+          "keywords": [
+            "nautical party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Nautical themed celebration"
+        },
+        {
+          "trend_name": "Soccer Party",
+          "keywords": [
+            "soccer party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Soccer-themed parties and supplies"
+        },
+        {
+          "trend_name": "Baseball Party",
+          "keywords": [
+            "baseball bags party favors",
+            "baseball party plates and napkins",
+            "baseball party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Baseball-themed parties and supplies"
+        },
+        {
+          "trend_name": "Football Party",
+          "keywords": [
+            "football party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Football-themed parties"
+        },
+        {
+          "trend_name": "Basketball Party",
+          "keywords": [
+            "basketball party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Basketball-themed parties"
+        },
+        {
+          "trend_name": "Volleyball Party",
+          "keywords": [
+            "volleyball party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Volleyball-themed parties"
+        }
+      ],
+      "licensed_ip_trends": [
+        {
+          "trend_name": "Frozen Princess Party",
+          "keywords": [
+            "frozen birthday party",
+            "elsa party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Ice princess, winter wonderland, snowflake themes",
+          "notes": "High demand for Frozen"
+        },
+        {
+          "trend_name": "Love Island Bachelorette",
+          "keywords": [
+            "love island bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "adjacent_opportunity": "Tropical paradise, beach party themes",
+          "notes": "Inspired by the reality TV show Love Island"
+        },
+        {
+          "trend_name": "K-Pop Demon Hunters Party",
+          "keywords": [
+            "kpop demon hunters party favors",
+            "kpop demon hunters party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "K-Pop fan party, concert/merch-inspired decorations",
+          "notes": "K-Pop themed"
+        },
+        {
+          "trend_name": "Gracie's Corner Party",
+          "keywords": [
+            "gracies corner party decorations",
+            "gracie's corner birthday party"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Character-based, storytime or creator-themed decorations",
+          "notes": "Kids party theme originating from an online creator"
+        },
+        {
+          "trend_name": "Squishmallow Party",
+          "keywords": [
+            "squishmallow party decorations",
+            "squishmallow birthday party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Plush-toy, soft pastel and cuddle-themed merchandise",
+          "notes": "Kids party theme based on popular plush toy brand"
+        },
+        {
+          "trend_name": "Survivor Party",
+          "keywords": [
+            "survivor party decorations",
+            "survivor themed party"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "adjacent_opportunity": "Tribal, outdoor adventure, competition motifs",
+          "notes": "Adventure/competition theme inspired by the reality TV show"
+        },
+        {
+          "trend_name": "Happy Gilmore Party",
+          "keywords": [
+            "happy gilmore party decorations",
+            "happy gilmore golf party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "adjacent_opportunity": "Golf-themed, comedic sports party motifs",
+          "notes": "Movie-based (Happy Gilmore) golf comedy theme"
+        },
+        {
+          "trend_name": "Taco Bell Party",
+          "keywords": [
+            "taco bell party decorations",
+            "taco bell themed party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "adjacent_opportunity": "Fast-food branding, neon and quick-serve restaurant motifs",
+          "notes": "Fast food brand themed party (Taco Bell)"
+        }
+      ],
+      "color_story_trends": [],
+      "aesthetic_motif_trends": [],
+      "other_misc_trends": []
+    },
+    "success": true
+  },
+  {
+    "model": "gpt-5",
+    "time": 164.3134241104126,
+    "issues_count": 4,
+    "issues": [
+      {
+        "type": "missed_licensed_ip",
+        "description": "Licensed IP themes found outside licensed_ip_trends (TV shows, movies, brands, YouTube channels).",
+        "affected_trends": [
+          "Love Island Bachelorette",
+          "Survivor Party",
+          "Happy Gilmore Party",
+          "Taco Bell Party",
+          "Gracie's Corner Party",
+          "Squishmallow Party"
+        ],
+        "affected_categories": [
+          "bachelorette_bridal_trends",
+          "general_party_trends",
+          "kids_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Cultural Fiesta groups multiple distinct cultural themes; should be split into specific trends (Hawaiian/Luau, Mexican/Fiesta, Nautical, Western/Cowboy).",
+        "affected_trends": [
+          "Cultural Fiesta"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Sports Party groups multiple distinct sports; should be split into specific trends (Soccer, Baseball, Football, Basketball, Volleyball).",
+        "affected_trends": [
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "misclassification",
+        "description": "Age-specific birthday theme (Sweet 16) is in kids_party_trends; should be in birthday_trends.",
+        "affected_trends": [
+          "Rose Gold Sweet 16"
+        ],
+        "affected_categories": [
+          "kids_party_trends",
+          "birthday_trends"
+        ]
+      }
+    ],
+    "licensed_ip_count": 7,
+    "cultural_fiesta_exists": false,
+    "sports_party_exists": false,
+    "has_luau_split": true,
+    "has_fiesta_split": true,
+    "has_western_split": true,
+    "has_soccer_split": true,
+    "has_baseball_split": true,
+    "has_football_split": true,
+    "corrected_trends": {
+      "birthday_trends": [
+        {
+          "trend_name": "Rose Gold Sweet 16",
+          "keywords": [
+            "rose gold sweet 16 party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Sweet 16 birthday theme in rose gold"
+        }
+      ],
+      "bachelorette_bridal_trends": [
+        {
+          "trend_name": "Final Fiesta",
+          "keywords": [
+            "final fiesta bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "A lively, colorful bachelorette theme"
+        }
+      ],
+      "emerging_new_trends": [
+        {
+          "trend_name": "K-Pop Demon Hunters Party",
+          "keywords": [
+            "kpop demon hunters party favors",
+            "kpop demon hunters party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "K-Pop inspired party with edgy, fantasy 'demon hunter' motifs"
+        }
+      ],
+      "kids_party_trends": [],
+      "general_party_trends": [
+        {
+          "trend_name": "Retirement Celebration",
+          "keywords": [
+            "retirement party decorations",
+            "happy retirement banner"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Retirement party theme"
+        },
+        {
+          "trend_name": "Hawaiian Luau Party",
+          "keywords": [
+            "luau party decorations",
+            "hawaiian party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Hawaiian/Luau cultural celebration theme"
+        },
+        {
+          "trend_name": "Mexican Fiesta Party",
+          "keywords": [
+            "fiesta party decorations",
+            "mexican party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Mexican fiesta cultural celebration theme"
+        },
+        {
+          "trend_name": "Nautical Party",
+          "keywords": [
+            "nautical party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Nautical and sailing-inspired party theme"
+        },
+        {
+          "trend_name": "Western Cowboy Party",
+          "keywords": [
+            "western party decorations",
+            "cowboy party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Western and cowboy themed party"
+        },
+        {
+          "trend_name": "Soccer Party",
+          "keywords": [
+            "soccer party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed party focused on soccer"
+        },
+        {
+          "trend_name": "Baseball Party",
+          "keywords": [
+            "baseball bags party favors",
+            "baseball party plates and napkins",
+            "baseball party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed party focused on baseball"
+        },
+        {
+          "trend_name": "Football Party",
+          "keywords": [
+            "football party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed party focused on football"
+        },
+        {
+          "trend_name": "Basketball Party",
+          "keywords": [
+            "basketball party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed party focused on basketball"
+        },
+        {
+          "trend_name": "Volleyball Party",
+          "keywords": [
+            "volleyball party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed party focused on volleyball"
+        }
+      ],
+      "licensed_ip_trends": [
+        {
+          "trend_name": "Frozen Princess Party",
+          "keywords": [
+            "frozen birthday party",
+            "elsa party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "High demand for Frozen",
+          "adjacent_opportunity": "Ice princess, winter wonderland, snowflake themes"
+        },
+        {
+          "trend_name": "Love Island Bachelorette",
+          "keywords": [
+            "love island bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "notes": "Bachelorette party theme inspired by the Love Island reality TV show",
+          "adjacent_opportunity": "Tropical paradise and beach party aesthetics without logos"
+        },
+        {
+          "trend_name": "Survivor Party",
+          "keywords": [
+            "survivor party decorations",
+            "survivor themed party"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "notes": "Adventure competition theme referencing the reality TV show",
+          "adjacent_opportunity": "Tropical island, tribal patterns, challenge games without IP"
+        },
+        {
+          "trend_name": "Happy Gilmore Party",
+          "keywords": [
+            "happy gilmore party decorations",
+            "happy gilmore golf party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "notes": "Comedy golf movie theme",
+          "adjacent_opportunity": "General golf party, mini-putt, 90s comedy vibes without IP"
+        },
+        {
+          "trend_name": "Taco Bell Party",
+          "keywords": [
+            "taco bell party decorations",
+            "taco bell themed party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "notes": "Fast-food restaurant brand theme",
+          "adjacent_opportunity": "Taco night fiesta, purple/pink neon palette, hot sauce aesthetics without logos"
+        },
+        {
+          "trend_name": "Gracie's Corner Party",
+          "keywords": [
+            "gracies corner party decorations",
+            "gracie's corner birthday party"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "Kids party theme referencing the YouTube channel",
+          "adjacent_opportunity": "Kids sing-along, ABC/123 learning, bright rainbow colors, music notes"
+        },
+        {
+          "trend_name": "Squishmallow Party",
+          "keywords": [
+            "squishmallow party decorations",
+            "squishmallow birthday party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "notes": "Party theme referencing the plush toy brand",
+          "adjacent_opportunity": "Kawaii plush/pastel animals, marshmallow textures, hearts and stars"
+        }
+      ],
+      "color_story_trends": [],
+      "aesthetic_motif_trends": [],
+      "other_misc_trends": []
+    },
+    "success": true
+  },
+  {
+    "model": "gpt-5.2",
+    "time": 29.992826223373413,
+    "issues_count": 11,
+    "issues": [
+      {
+        "type": "duplicate_keyword",
+        "description": "Keyword appears in multiple trends: 'baseball party supplies' is present in both 'Baseball Party' and 'Sports Party'.",
+        "affected_trends": [
+          "Baseball Party",
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "emerging_new_trends",
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a reality TV show ('Love Island') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Love Island Bachelorette"
+        ],
+        "affected_categories": [
+          "bachelorette_bridal_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a specific online creator/kids channel ('Gracie's Corner') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Gracie's Corner Party"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a commercial product brand ('Squishmallows') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Squishmallow Party"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a TV franchise ('Survivor') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Survivor Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a movie ('Happy Gilmore') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Happy Gilmore Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references a restaurant/brand ('Taco Bell') and should be treated as licensed IP.",
+        "affected_trends": [
+          "Taco Bell Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "missed_licensed_ip",
+        "description": "Trend references K-Pop IP/media ('K-Pop Demon Hunters') and should be treated as licensed IP.",
+        "affected_trends": [
+          "K-Pop Demon Hunters Party"
+        ],
+        "affected_categories": [
+          "emerging_new_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Trend bundles multiple distinct cultural themes (Luau/Hawaiian, Mexican/Fiesta, Nautical, Western/Cowboy) and should be split into separate trends.",
+        "affected_trends": [
+          "Cultural Fiesta"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "catch_all",
+        "description": "Trend bundles multiple distinct sports (Soccer, Baseball, Football, Basketball, Volleyball) and should be split into separate trends.",
+        "affected_trends": [
+          "Sports Party"
+        ],
+        "affected_categories": [
+          "general_party_trends"
+        ]
+      },
+      {
+        "type": "misclassification",
+        "description": "Sweet 16 is a teen birthday occasion and should be in birthday_trends, not kids_party_trends.",
+        "affected_trends": [
+          "Rose Gold Sweet 16"
+        ],
+        "affected_categories": [
+          "kids_party_trends"
+        ]
+      }
+    ],
+    "licensed_ip_count": 8,
+    "cultural_fiesta_exists": false,
+    "sports_party_exists": false,
+    "has_luau_split": true,
+    "has_fiesta_split": true,
+    "has_western_split": true,
+    "has_soccer_split": true,
+    "has_baseball_split": false,
+    "has_football_split": true,
+    "corrected_trends": {
+      "birthday_trends": [
+        {
+          "trend_name": "Rose Gold Sweet 16",
+          "keywords": [
+            "rose gold sweet 16 party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Sweet 16 (teen milestone birthday) with rose-gold color story."
+        }
+      ],
+      "bachelorette_bridal_trends": [
+        {
+          "trend_name": "Final Fiesta",
+          "keywords": [
+            "final fiesta bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "A lively, colorful bachelorette theme."
+        }
+      ],
+      "emerging_new_trends": [
+        {
+          "trend_name": "Baseball Party",
+          "keywords": [
+            "baseball bags party favors",
+            "baseball party plates and napkins"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sports themed (baseball)."
+        }
+      ],
+      "kids_party_trends": [],
+      "general_party_trends": [
+        {
+          "trend_name": "Retirement Celebration",
+          "keywords": [
+            "retirement party decorations",
+            "happy retirement banner"
+          ],
+          "signal_strength": "medium",
+          "can_produce": true,
+          "notes": "Retirement party theme."
+        },
+        {
+          "trend_name": "Luau Party",
+          "keywords": [
+            "luau party decorations",
+            "hawaiian party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Tropical luau party theme (non-licensed)."
+        },
+        {
+          "trend_name": "Mexican Fiesta Party",
+          "keywords": [
+            "fiesta party decorations",
+            "mexican party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Mexican fiesta party theme (non-licensed)."
+        },
+        {
+          "trend_name": "Nautical Party",
+          "keywords": [
+            "nautical party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Nautical/sea-inspired party theme."
+        },
+        {
+          "trend_name": "Western Cowboy Party",
+          "keywords": [
+            "western party decorations",
+            "cowboy party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Western/cowboy party theme."
+        },
+        {
+          "trend_name": "Soccer Party",
+          "keywords": [
+            "soccer party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sport-specific party theme (soccer)."
+        },
+        {
+          "trend_name": "Football Party",
+          "keywords": [
+            "football party theme"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sport-specific party theme (football; non-team specific)."
+        },
+        {
+          "trend_name": "Basketball Party",
+          "keywords": [
+            "basketball party"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sport-specific party theme (basketball)."
+        },
+        {
+          "trend_name": "Volleyball Party",
+          "keywords": [
+            "volleyball party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": true,
+          "notes": "Sport-specific party theme (volleyball)."
+        }
+      ],
+      "licensed_ip_trends": [
+        {
+          "trend_name": "Frozen Princess Party",
+          "keywords": [
+            "frozen birthday party",
+            "elsa party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Ice princess, winter wonderland, snowflake themes",
+          "notes": "Licensed Disney IP; high demand for Frozen."
+        },
+        {
+          "trend_name": "Love Island Bachelorette",
+          "keywords": [
+            "love island bachelorette party decorations"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "adjacent_opportunity": "Tropical villa, beach romance, 'summer island' bachelorette themes",
+          "notes": "Reality TV show reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "Gracie's Corner Party",
+          "keywords": [
+            "gracies corner party decorations",
+            "gracie's corner birthday party"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Bright primary color kids music party, learning-themed 'music time' decorations",
+          "notes": "Online creator/kids channel reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "Squishmallow Party",
+          "keywords": [
+            "squishmallow party decorations",
+            "squishmallow birthday party supplies"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "Kawaii plush, pastel 'cuddle crew', cute critter birthday themes",
+          "notes": "Commercial toy brand reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "Survivor Party",
+          "keywords": [
+            "survivor party decorations",
+            "survivor themed party"
+          ],
+          "signal_strength": "medium",
+          "can_produce": false,
+          "adjacent_opportunity": "Tropical adventure challenge, 'island games', generic jungle competition themes",
+          "notes": "TV show reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "Happy Gilmore Party",
+          "keywords": [
+            "happy gilmore party decorations",
+            "happy gilmore golf party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "adjacent_opportunity": "90s golf comedy, generic golf party, 'tee time' birthday themes",
+          "notes": "Movie reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "Taco Bell Party",
+          "keywords": [
+            "taco bell party decorations",
+            "taco bell themed party"
+          ],
+          "signal_strength": "low",
+          "can_produce": false,
+          "adjacent_opportunity": "Taco night fiesta, fast-food parody, late-night snack theme (generic)",
+          "notes": "Restaurant/brand reference; treat as licensed IP."
+        },
+        {
+          "trend_name": "K-Pop Demon Hunters Party",
+          "keywords": [
+            "kpop demon hunters party favors",
+            "kpop demon hunters party decorations"
+          ],
+          "signal_strength": "high",
+          "can_produce": false,
+          "adjacent_opportunity": "K-pop neon concert aesthetic, anime/demon-slayer inspired (generic) themes, gothic glam",
+          "notes": "K-pop/media IP reference; treat as licensed IP."
+        }
+      ],
+      "color_story_trends": [],
+      "aesthetic_motif_trends": [],
+      "other_misc_trends": []
+    },
+    "success": true
+  }
+]

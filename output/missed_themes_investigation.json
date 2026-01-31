@@ -1,0 +1,600 @@
+{
+  "in_raw_only": [
+    {
+      "theme": "ballerina",
+      "search_terms": [
+        "ballerina",
+        "ballet",
+        "tutu"
+      ],
+      "raw_count": 8,
+      "sample_keywords": [
+        "ballerina party decorations",
+        "ballerina party favors",
+        "ballet party decorations",
+        "ballerina party",
+        "ballerina party supplies"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "birthday crowns",
+      "search_terms": [
+        "birthday crown",
+        "crown party",
+        "party crown",
+        "tiara"
+      ],
+      "raw_count": 8,
+      "sample_keywords": [
+        "party crowns",
+        "crown party favors",
+        "party crown",
+        "party crowns for adults",
+        "party tiaras"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "strawberry",
+      "search_terms": [
+        "strawberry",
+        "berry"
+      ],
+      "raw_count": 31,
+      "sample_keywords": [
+        "strawberry shortcake party decorations",
+        "strawberry party favors",
+        "strawberry party decorations",
+        "strawberry decorations for party",
+        "strawberry shortcake party"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "50th birthday",
+      "search_terms": [
+        "50th",
+        "fifty"
+      ],
+      "raw_count": 4,
+      "sample_keywords": [
+        "50th party decorations",
+        "50th anniversary party favors",
+        "50th party favors",
+        "50th party favors for guests"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "70th birthday",
+      "search_terms": [
+        "70th",
+        "seventy"
+      ],
+      "raw_count": 2,
+      "sample_keywords": [
+        "70th party decorations",
+        "70th party favors"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "love is brewing",
+      "search_terms": [
+        "love is brewing",
+        "brewing"
+      ],
+      "raw_count": 1,
+      "sample_keywords": [
+        "baby is brewing party favors"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "apres ski",
+      "search_terms": [
+        "apres ski",
+        "ski bach",
+        "ski party",
+        "slope"
+      ],
+      "raw_count": 5,
+      "sample_keywords": [
+        "apres ski party",
+        "ski party decorations",
+        "apres ski party decor",
+        "ski party",
+        "apres ski party decorations"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "dia de los muertos",
+      "search_terms": [
+        "dia de los muertos",
+        "day of the dead",
+        "sugar skull",
+        "muertos"
+      ],
+      "raw_count": 9,
+      "sample_keywords": [
+        "day of the dead party",
+        "day of the dead party decorations",
+        "day of the dead party favors",
+        "day of the dead party supplies",
+        "dia de los muertos party"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "veterans day",
+      "search_terms": [
+        "veterans day",
+        "veteran"
+      ],
+      "raw_count": 1,
+      "sample_keywords": [
+        "veterans day party favors"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "speakeasy",
+      "search_terms": [
+        "speakeasy",
+        "1920",
+        "roaring 20",
+        "gatsby",
+        "great gatsby"
+      ],
+      "raw_count": 16,
+      "sample_keywords": [
+        "great gatsby party decorations",
+        "roaring 20s party decorations",
+        "1920s party decorations",
+        "gatsby party decorations",
+        "speakeasy party decorations"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "prohibition",
+      "search_terms": [
+        "prohibition"
+      ],
+      "raw_count": 1,
+      "sample_keywords": [
+        "prohibition party decorations"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "divorce party",
+      "search_terms": [
+        "divorce",
+        "freedom party",
+        "newly single",
+        "single party"
+      ],
+      "raw_count": 8,
+      "sample_keywords": [
+        "divorce party decorations for women",
+        "divorce party decorations",
+        "divorce party",
+        "divorce party favors",
+        "divorce party stuff"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "stray kids",
+      "search_terms": [
+        "stray kids",
+        "skz party"
+      ],
+      "raw_count": 3,
+      "sample_keywords": [
+        "stray kids party decorations",
+        "stray kids party favors",
+        "stray kids party supplies"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    },
+    {
+      "theme": "twilight",
+      "search_terms": [
+        "twilight"
+      ],
+      "raw_count": 5,
+      "sample_keywords": [
+        "twilight party decorations",
+        "twilight party",
+        "twilight decorations for party",
+        "twilight party supplies",
+        "twilight themed party decorations"
+      ],
+      "reason": "Filtered out during scoring phase - did not meet trend thresholds"
+    }
+  ],
+  "in_pool_not_v3": [
+    {
+      "theme": "aged to perfection",
+      "search_terms": [
+        "aged to perfection",
+        "whiskey",
+        "bourbon"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "bourbon party decorations"
+      ],
+      "pool_details": [
+        {
+          "keyword": "bourbon party decorations",
+          "trend_score": "80.55",
+          "trend_tier": "HOT",
+          "category": "emerging_new_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "medieval",
+      "search_terms": [
+        "medieval",
+        "knight",
+        "castle",
+        "dragon"
+      ],
+      "pool_count": 3,
+      "sample_keywords": [
+        "how to train your dragon party decorations",
+        "how to train your dragon party favors",
+        "how to train your dragon party supplies"
+      ],
+      "pool_details": [
+        {
+          "keyword": "how to train your dragon party decorations",
+          "trend_score": "67.0",
+          "trend_tier": "RISING",
+          "category": "licensed_ip_trends"
+        },
+        {
+          "keyword": "how to train your dragon party favors",
+          "trend_score": "65.33",
+          "trend_tier": "RISING",
+          "category": "licensed_ip_trends"
+        },
+        {
+          "keyword": "how to train your dragon party supplies",
+          "trend_score": "57.49",
+          "trend_tier": "WATCHING",
+          "category": "licensed_ip_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "40th birthday",
+      "search_terms": [
+        "40th",
+        "forty",
+        "fabulous forty"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "40th party favors"
+      ],
+      "pool_details": [
+        {
+          "keyword": "40th party favors",
+          "trend_score": "61.75",
+          "trend_tier": "WATCHING",
+          "category": "other_misc_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "espresso martini",
+      "search_terms": [
+        "espresso martini",
+        "martini",
+        "espresso"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "martini party favors"
+      ],
+      "pool_details": [
+        {
+          "keyword": "martini party favors",
+          "trend_score": "65.25",
+          "trend_tier": "RISING",
+          "category": "emerging_new_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "celestial",
+      "search_terms": [
+        "celestial",
+        "moon and stars",
+        "astrology"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "moon and stars party decorations"
+      ],
+      "pool_details": [
+        {
+          "keyword": "moon and stars party decorations",
+          "trend_score": "72.5",
+          "trend_tier": "RISING",
+          "category": "emerging_new_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "retirement",
+      "search_terms": [
+        "retirement",
+        "retiring",
+        "retired"
+      ],
+      "pool_count": 2,
+      "sample_keywords": [
+        "retirement party plates and napkins",
+        "retirement party decorations"
+      ],
+      "pool_details": [
+        {
+          "keyword": "retirement party plates and napkins",
+          "trend_score": "77.55",
+          "trend_tier": "HOT",
+          "category": "emerging_new_trends"
+        },
+        {
+          "keyword": "retirement party decorations",
+          "trend_score": "44.9",
+          "trend_tier": "STABLE",
+          "category": "other_misc_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "betty boop",
+      "search_terms": [
+        "betty boop"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "betty boop party decorations"
+      ],
+      "pool_details": [
+        {
+          "keyword": "betty boop party decorations",
+          "trend_score": "55.42",
+          "trend_tier": "WATCHING",
+          "category": "licensed_ip_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    },
+    {
+      "theme": "gilmore girls",
+      "search_terms": [
+        "gilmore",
+        "stars hollow"
+      ],
+      "pool_count": 1,
+      "sample_keywords": [
+        "happy gilmore party decorations"
+      ],
+      "pool_details": [
+        {
+          "keyword": "happy gilmore party decorations",
+          "trend_score": "75.55",
+          "trend_tier": "HOT",
+          "category": "emerging_new_trends"
+        }
+      ],
+      "reason": "In trend pool but AI grouping did not surface this as a distinct trend"
+    }
+  ],
+  "in_v3": [
+    {
+      "theme": "aging like fine wine",
+      "v3_keywords": [
+        "wine party decor"
+      ]
+    },
+    {
+      "theme": "fall birthday",
+      "v3_keywords": [
+        "fall party decorations",
+        "fall party decor",
+        "fall party favors"
+      ]
+    },
+    {
+      "theme": "f1",
+      "v3_keywords": [
+        "race car party favors"
+      ]
+    }
+  ],
+  "not_in_data": [
+    {
+      "theme": "halloween birthday",
+      "search_terms": [
+        "halloween birthday",
+        "spooky birthday",
+        "halloween party"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "boo you're two",
+      "search_terms": [
+        "boo you're two",
+        "boo youre two",
+        "boo two",
+        "spooky two"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "berry first birthday",
+      "search_terms": [
+        "berry first",
+        "berry 1st",
+        "berry one",
+        "berry sweet"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "berry sweet baby",
+      "search_terms": [
+        "berry sweet",
+        "strawberry baby",
+        "strawberry shower"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "30th birthday",
+      "search_terms": [
+        "30th",
+        "thirty",
+        "dirty thirty"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "bride fuzzy socks",
+      "search_terms": [
+        "bride sock",
+        "fuzzy sock",
+        "bridal sock"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "fall in love bridal",
+      "search_terms": [
+        "fall in love",
+        "fall bridal"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "snow in love",
+      "search_terms": [
+        "snow in love",
+        "winter bridal",
+        "winter bride"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "boots and bubbly",
+      "search_terms": [
+        "boots and bubbly",
+        "boots bubbly",
+        "cowgirl bridal"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "miss to mrs",
+      "search_terms": [
+        "miss to mrs",
+        "miss mrs",
+        "from miss"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "she found her boo",
+      "search_terms": [
+        "found her boo",
+        "boo bridal",
+        "boo bride"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "halloween bridal",
+      "search_terms": [
+        "halloween bridal",
+        "halloween bride",
+        "spooky bridal"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "bride sweatshirt",
+      "search_terms": [
+        "bride sweatshirt",
+        "bridal sweatshirt",
+        "wifey sweatshirt"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "trunk or treat",
+      "search_terms": [
+        "trunk or treat",
+        "trunk treat"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "thanksgiving",
+      "search_terms": [
+        "thanksgiving"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "girlsgiving",
+      "search_terms": [
+        "girlsgiving",
+        "girls giving"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "two to the moon",
+      "search_terms": [
+        "two to the moon",
+        "moon two",
+        "space two"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "over the moon baby shower",
+      "search_terms": [
+        "over the moon",
+        "moon baby"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    },
+    {
+      "theme": "gimme one margarita",
+      "search_terms": [
+        "gimme one margarita",
+        "one margarita",
+        "margarita one"
+      ],
+      "reason": "Keywords do not exist in Amazon data"
+    }
+  ]
+}

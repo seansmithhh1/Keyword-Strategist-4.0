@@ -1,0 +1,3987 @@
+{
+  "birthday_trends": [
+    {
+      "trend_name": "Sweet 16 Party",
+      "keywords": [
+        "sweet 16 party decorations boy",
+        "sweet 16 party supplies",
+        "sweet 16 party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Emerging trend with rising demand for Sweet 16 celebrations, especially for boys. Opportunity to develop gender-specific and themed decorations."
+    }
+  ],
+  "bachelorette_bridal_trends": [
+    {
+      "trend_name": "Final Fiesta Bachelorette",
+      "keywords": [
+        "final fiesta bachelorette party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Combines bachelorette celebrations with a festive Mexican fiesta theme."
+    },
+    {
+      "trend_name": "Til Death Do Us Party",
+      "keywords": [
+        "til death do us party bachelorette"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A playful twist on traditional bachelorette themes with a hint of dark humor."
+    },
+    {
+      "trend_name": "Witch Bachelorette",
+      "keywords": [
+        "witch bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A mystical and magical theme perfect for bachelorettes who love a bit of witchy fun."
+    },
+    {
+      "trend_name": "Goth Bachelorette",
+      "keywords": [
+        "goth bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "For brides who prefer a darker, more alternative celebration."
+    },
+    {
+      "trend_name": "Same Hole Forever",
+      "keywords": [
+        "same hole forever bachelor party"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Humorous and cheeky theme for bachelor parties."
+    },
+    {
+      "trend_name": "Golf Bachelor Party",
+      "keywords": [
+        "golf bachelor party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Targets golf enthusiasts with themed favors and activities."
+    },
+    {
+      "trend_name": "Engagement Party",
+      "keywords": [
+        "i do bbq decorations for engagement party",
+        "engagement party decorations",
+        "plastic engagement rings for party",
+        "engagement party photo backdrops",
+        "engagement party supplies"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Merged duplicates across categories; includes decor, supplies, and photo backdrop intent."
+    },
+    {
+      "trend_name": "Bridal Party",
+      "keywords": [
+        "bridal party hangers",
+        "bridal party pjs set",
+        "bridal party tote bags",
+        "bridal party pajamas",
+        "bridal party pj sets"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates across category; bridal party gifting + getting-ready apparel focus."
+    },
+    {
+      "trend_name": "Bachelorette Party",
+      "keywords": [
+        "bachelorette party gift bride",
+        "bachelorette party gifts bride",
+        "sashes for bachelorette party",
+        "penis straws bachelorette party",
+        "fun bachelorette party stuff",
+        "bachelorette party accessories"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates; core bachelorette gifting + accessories + novelty drinkware."
+    },
+    {
+      "trend_name": "Wedding Party",
+      "keywords": [
+        "wedding party pajamas",
+        "bridal party slippers for wedding day"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates; focuses on getting-ready items for the broader wedding party."
+    },
+    {
+      "trend_name": "Matching Bridal Party Pjs Sets",
+      "keywords": [
+        "matching bridal party pjs sets"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (69.7). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Engagement Party Gifts For Couples",
+      "keywords": [
+        "engagement party gifts for couples"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.9). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Gifts For Bride At Bachelorette Party",
+      "keywords": [
+        "gifts for bride at bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 56.0)"
+    },
+    {
+      "trend_name": "Pencil Decorations For Bachelorette Party",
+      "keywords": [
+        "pencil decorations for bachelorette party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 55.3)"
+    },
+    {
+      "trend_name": "5Pcs Stage Light Machine Premium Material For Wedding, Stage, Dj, Disco, Party Celebration Occasions",
+      "keywords": [
+        "5pcs stage light machine premium material for wedding, stage, dj, disco, party celebration occasions"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 57.4)"
+    }
+  ],
+  "emerging_new_trends": [
+    {
+      "trend_name": "Jungle Party",
+      "keywords": [
+        "jungle decorations party"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Nature-inspired theme suitable for children's parties and outdoor events."
+    },
+    {
+      "trend_name": "Bourbon Party",
+      "keywords": [
+        "bourbon party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Sophisticated theme for adult gatherings, focusing on bourbon tasting and decor."
+    },
+    {
+      "trend_name": "Pool Party",
+      "keywords": [
+        "pool party hype fire baseball bat",
+        "beach bag pool party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Summer-themed party ideal for outdoor gatherings and water activities."
+    },
+    {
+      "trend_name": "Moon and Stars Party",
+      "keywords": [
+        "moon and stars party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Celestial theme suitable for both children's and adult parties, focusing on decor."
+    },
+    {
+      "trend_name": "Wine Tasting Party",
+      "keywords": [
+        "wine tasting party",
+        "wine party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Sophisticated theme for adult gatherings, focusing on wine tasting and elegant decor."
+    },
+    {
+      "trend_name": "Candy Candy Anime Party",
+      "keywords": [
+        "candy candy anime party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Anime-themed party appealing to fans of the genre, focusing on decor and themed activities."
+    },
+    {
+      "trend_name": "Floral Party",
+      "keywords": [
+        "floral party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Nature-inspired theme with floral elements, suitable for various occasions."
+    },
+    {
+      "trend_name": "Cheetah Cherry Party",
+      "keywords": [
+        "cheetah cherry party decorations",
+        "cherry and cheetah party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Unique combination of animal print and fruity elements, appealing for bold and fun parties."
+    },
+    {
+      "trend_name": "Leopard Print Party",
+      "keywords": [
+        "leopard print decorations for party",
+        "leopard decorations party",
+        "cheetah print party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Animal print theme popular for fashion-forward and bold party settings."
+    },
+    {
+      "trend_name": "Camping Party",
+      "keywords": [
+        "camping party plates",
+        "one happy camper party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Outdoor adventure theme suitable for kids and family gatherings."
+    },
+    {
+      "trend_name": "Ice Cream Drip Party",
+      "keywords": [
+        "ice cream drip party decorations",
+        "ice cream bowls for party",
+        "ice cream drip baseball party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Sweet and colorful theme; includes crossover search intent that uses 'baseball' with drip aesthetic."
+    },
+    {
+      "trend_name": "Showgirl Party",
+      "keywords": [
+        "life of a showgirl party decorations",
+        "life of a showgirl party",
+        "showgirl party decorations",
+        "showgirl party decor",
+        "the life of a showgirl party decor"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Glamorous theme inspired by showgirls, suitable for adult parties with a touch of elegance."
+    },
+    {
+      "trend_name": "Mahjong Party",
+      "keywords": [
+        "mahjong party supplies",
+        "mahjong party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Cultural and strategic game theme, appealing to fans of Mahjong and cultural gatherings."
+    },
+    {
+      "trend_name": "Adopt a Pet Party",
+      "keywords": [
+        "adopt a goose party favor",
+        "adopt a kitty party favors",
+        "adopt a horse party favor",
+        "adopt a farm animal party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Cute and engaging theme for children's parties, focusing on animal adoption play."
+    },
+    {
+      "trend_name": "Brainrot Party",
+      "keywords": [
+        "brain rot party decorations",
+        "brainrot party favors",
+        "italian brainrot party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Quirky and fun theme with a focus on brain-themed decor and activities."
+    },
+    {
+      "trend_name": "Spy Party",
+      "keywords": [
+        "spy party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Adventure and mystery theme, popular with kids and suitable for interactive party games."
+    },
+    {
+      "trend_name": "Valentine's Party",
+      "keywords": [
+        "valentines party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Romantic and sweet theme for Valentine's Day celebrations, focusing on love-themed decor."
+    },
+    {
+      "trend_name": "Silly Goose Party",
+      "keywords": [
+        "one silly goose party favors",
+        "silly goose party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Playful and humorous theme, ideal for lighthearted gatherings and children's parties."
+    },
+    {
+      "trend_name": "Lighted Party",
+      "keywords": [
+        "lighted balloons for party",
+        "light party favors",
+        "light up party accessories"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Auto-promoted: HOT tier (score: 80.5). HOT tier keyword"
+    },
+    {
+      "trend_name": "Bows Party",
+      "keywords": [
+        "bows decoration party",
+        "bow plates and napkins party supplies",
+        "black bow themed party decorations",
+        "bows party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Hoco Party",
+      "keywords": [
+        "hoco party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "2026 Party",
+      "keywords": [
+        "new years eve party supplies 2026"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Popcorn Party Bags",
+      "keywords": [
+        "popcorn party bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Laser Party Lights",
+      "keywords": [
+        "laser party lights"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Black Sunglasses Party Pack",
+      "keywords": [
+        "black sunglasses party pack"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Hanging Streamers Party",
+      "keywords": [
+        "hanging streamers party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Spoon Holder For Party",
+      "keywords": [
+        "spoon holder for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Cake Holder For Party",
+      "keywords": [
+        "cake holder for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Plastic Serving Trays For Party",
+      "keywords": [
+        "plastic serving trays for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Magnifying Glass Party Favor",
+      "keywords": [
+        "magnifying glass party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (74.5). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Message Phone For Party",
+      "keywords": [
+        "message phone for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (71.3). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Cookout Essentials For Party",
+      "keywords": [
+        "cookout essentials for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (71.0). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Surf Board Decorations For Party",
+      "keywords": [
+        "surf board decorations for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (70.9). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Sea Shell Party Decor",
+      "keywords": [
+        "sea shell party decor",
+        "seashell decorations for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (70.9). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Balloon Party",
+      "keywords": [
+        "balloon party decorations",
+        "balloons stands for party",
+        "balloon party arch"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (70.1). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Candy Station For Party",
+      "keywords": [
+        "candy station for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (70.0). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Bridal Party Jewelry Sets",
+      "keywords": [
+        "bridal party jewelry sets"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (69.7). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Trick Or Three Party",
+      "keywords": [
+        "trick or three party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Boas Party",
+      "keywords": [
+        "boas party pack"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Kpop Party",
+      "keywords": [
+        "kpop decorations party",
+        "kpop party bags",
+        "k pop party favors",
+        "kpop party decorations",
+        "kpop party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Fsu Party",
+      "keywords": [
+        "fsu party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Sequin Party Tops",
+      "keywords": [
+        "sequin party tops"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.3). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Martini Party",
+      "keywords": [
+        "martini party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.2). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Thank You For Coming Party",
+      "keywords": [
+        "thank you for coming party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.2). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Game Night Party",
+      "keywords": [
+        "game night decorations party adult"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Number Lights For Party",
+      "keywords": [
+        "number lights for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.1). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Mini Party Hats For Toys",
+      "keywords": [
+        "mini party hats for toys"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.0). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Dinner Party Essentials",
+      "keywords": [
+        "dinner+party+essentials"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with high score (65.0). RISING tier keyword. Trend name derived from keyword"
+    },
+    {
+      "trend_name": "Cherry Party",
+      "keywords": [
+        "cherry party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Airforce Party",
+      "keywords": [
+        "airforce party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Saja Boys Party",
+      "keywords": [
+        "saja boys party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Denim And Pearls Party",
+      "keywords": [
+        "denim and pearls party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Whoo Party",
+      "keywords": [
+        "party whoo balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Foil Party",
+      "keywords": [
+        "foil party balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Kids' Party",
+      "keywords": [
+        "kids' party banners"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Pastel Party",
+      "keywords": [
+        "pastel streamers party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Stem Party",
+      "keywords": [
+        "stem party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Women'S Party Tops",
+      "keywords": [
+        "women's party tops"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.9)"
+    },
+    {
+      "trend_name": "Soda Pop Party",
+      "keywords": [
+        "soda pop party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Owin Women'S Adjustable Spaghetti Straps Sleeveless High Waist Split Midi Bodycon Cocktail Party Dre",
+      "keywords": [
+        "owin women's adjustable spaghetti straps sleeveless high waist split midi bodycon cocktail party dre"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 59.6)"
+    },
+    {
+      "trend_name": "Party Cocktail",
+      "keywords": [
+        "party cocktail cups"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 72.3)"
+    },
+    {
+      "trend_name": "Diary Of A Wimpy Kid Party Pooper\ufffc",
+      "keywords": [
+        "diary of a wimpy kid party pooper\ufffc"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Yoyo Party",
+      "keywords": [
+        "yoyo party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 74.5)"
+    },
+    {
+      "trend_name": "Invisible Ink Pen Party",
+      "keywords": [
+        "invisible ink pen party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Kpop Demon Hunter Party",
+      "keywords": [
+        "kpop demon hunter party",
+        "kpop demon hunter party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Party Woo",
+      "keywords": [
+        "balloons party woo"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Cocktail Party Pants Suit",
+      "keywords": [
+        "cocktail party pants suit"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 69.4)"
+    },
+    {
+      "trend_name": "Demon Hunters Party",
+      "keywords": [
+        "demon hunters party favors",
+        "demon hunters party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Brown Party",
+      "keywords": [
+        "brown party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Cocktail Party",
+      "keywords": [
+        "cocktail party pant suits",
+        "women sexy v neck sleeveless mesh ruffle hem bodycon maxi casual backless high slit cocktail party d"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Margaritas Party",
+      "keywords": [
+        "margaritas party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Bow Party Bags",
+      "keywords": [
+        "bow party bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 68.1)"
+    },
+    {
+      "trend_name": "Balloons For Party",
+      "keywords": [
+        "balloons for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Off Shoulder Party Tops",
+      "keywords": [
+        "off shoulder party tops"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.9)"
+    },
+    {
+      "trend_name": "Brunch Party",
+      "keywords": [
+        "brunch party supplies"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    },
+    {
+      "trend_name": "Cake Plates For Party",
+      "keywords": [
+        "cake plates for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.4)"
+    },
+    {
+      "trend_name": "Bow Party",
+      "keywords": [
+        "bow themed party favors",
+        "bow party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Baseball Drip Party",
+      "keywords": [
+        "baseball drip party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Huntrix Party",
+      "keywords": [
+        "huntrix party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Boots And Bows Party",
+      "keywords": [
+        "boots and bows party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Plastic Bowls For Party",
+      "keywords": [
+        "plastic bowls for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Engagement Party Banners",
+      "keywords": [
+        "engagement party banners"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Kids Party Favor Candy",
+      "keywords": [
+        "kids party favor candy"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Microphone Party Favors For Kids",
+      "keywords": [
+        "microphone party favors for kids"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Ramen Party",
+      "keywords": [
+        "ramen party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Large Bowls For Party",
+      "keywords": [
+        "large bowls for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "One Shoulder Formal Party Gowns",
+      "keywords": [
+        "one shoulder formal party gowns"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "One Party Hat",
+      "keywords": [
+        "one party hat"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.4)"
+    },
+    {
+      "trend_name": "Boots On The Ground Party",
+      "keywords": [
+        "boots on the ground party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Bow Party Favor Bags",
+      "keywords": [
+        "bow party favor bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Whimsical Party",
+      "keywords": [
+        "whimsical party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Honeycomb Party",
+      "keywords": [
+        "honeycomb party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Disposable Party",
+      "keywords": [
+        "plastic party plates disposable"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Portable Food Warmer For Party",
+      "keywords": [
+        "portable food warmer for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Don Julio Party",
+      "keywords": [
+        "don julio party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Party Balloons Decorations Kit",
+      "keywords": [
+        "party balloons decorations kit"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 58.7)"
+    },
+    {
+      "trend_name": "Sports Party",
+      "keywords": [
+        "sports party bags",
+        "sports party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Party Snack Bowls",
+      "keywords": [
+        "party snack bowls"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 59.9)"
+    },
+    {
+      "trend_name": "Extra Large Glass Salad Bowl Set - Party Salad Bowls With Acacia Wood Base And Serving Utensils - El",
+      "keywords": [
+        "extra large glass salad bowl set - party salad bowls with acacia wood base and serving utensils - el"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Dandys World Party",
+      "keywords": [
+        "dandys world party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    },
+    {
+      "trend_name": "Plastic Wine Glasses For Party",
+      "keywords": [
+        "plastic wine glasses for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.6)"
+    },
+    {
+      "trend_name": "Fall Party",
+      "keywords": [
+        "fall party plates and napkins sets",
+        "fall party crafts for kids"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Pink Bow Party",
+      "keywords": [
+        "pink bow party supplies",
+        "pink bow party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Book Themed Party",
+      "keywords": [
+        "book themed party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Sparkly Party Skirts",
+      "keywords": [
+        "sparkly party skirts"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Hocille Women'S Sexy V Neck Backless Bodycon Spaghetti Strap Elegant Ruffle Maxi Cocktail Party Dres",
+      "keywords": [
+        "hocille women's sexy v neck backless bodycon spaghetti strap elegant ruffle maxi cocktail party dres"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Labubu Party",
+      "keywords": [
+        "labubu party favors for kids",
+        "labubu party decorations for girls"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "K Pop Demon Hunters Party",
+      "keywords": [
+        "k pop demon hunters party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Candy Containers For Party",
+      "keywords": [
+        "candy containers for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Waymaker Women'S Sexy V Neck Spaghetti Strap Sleeveless Wrap Ruched Side Slit Bodycon Cocktail Party",
+      "keywords": [
+        "waymaker women's sexy v neck spaghetti strap sleeveless wrap ruched side slit bodycon cocktail party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Margarita Party",
+      "keywords": [
+        "margarita party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "La Bubu Party",
+      "keywords": [
+        "la bubu party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Bad To The Bone Party",
+      "keywords": [
+        "bad to the bone party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Candy Microphone Party Favor",
+      "keywords": [
+        "candy microphone party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Fancy Plastic Plates For Party",
+      "keywords": [
+        "fancy plastic plates for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.3)"
+    },
+    {
+      "trend_name": "Positive Ghost Party",
+      "keywords": [
+        "positive ghost party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Backless Party Tops",
+      "keywords": [
+        "backless party tops"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.8)"
+    },
+    {
+      "trend_name": "Pizza Warmer For Party",
+      "keywords": [
+        "pizza warmer for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Educational Party",
+      "keywords": [
+        "educational party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    },
+    {
+      "trend_name": "Cloud Slime Party",
+      "keywords": [
+        "cloud slime party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.4)"
+    },
+    {
+      "trend_name": "Engagement Party",
+      "keywords": [
+        "engagement party welcome sign"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Dessert Trays For Party",
+      "keywords": [
+        "dessert trays for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Construction Cones For Party",
+      "keywords": [
+        "construction cones for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.9)"
+    },
+    {
+      "trend_name": "Masks For Masquerade Party",
+      "keywords": [
+        "masks for masquerade party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 68.3)"
+    },
+    {
+      "trend_name": "Microphone Party",
+      "keywords": [
+        "microphone party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Life Of A Showgirl Party",
+      "keywords": [
+        "life of a showgirl party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Party Balloons Numbers",
+      "keywords": [
+        "party balloons numbers"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 59.2)"
+    },
+    {
+      "trend_name": "Ferlema Womens 2024 Long Puff Sleeve Smocked High Neck Tie Waist Floral Lace A Line Flowy Party Mini",
+      "keywords": [
+        "ferlema womens 2024 long puff sleeve smocked high neck tie waist floral lace a line flowy party mini"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Champagne Wall For Party",
+      "keywords": [
+        "champagne wall for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Kazoo Party",
+      "keywords": [
+        "kazoo party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Bow Plates For Party",
+      "keywords": [
+        "bow plates for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Party Woo Balloon Arch Kit",
+      "keywords": [
+        "party woo balloon arch kit"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 60.2)"
+    },
+    {
+      "trend_name": "Lazer Lights For Party",
+      "keywords": [
+        "lazer lights for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.5)"
+    },
+    {
+      "trend_name": "Fast One Party",
+      "keywords": [
+        "fast one party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Princess Party",
+      "keywords": [
+        "party favors princess"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Superhero Masks For Kids Party",
+      "keywords": [
+        "superhero masks for kids party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 68.0)"
+    },
+    {
+      "trend_name": "Goose Party",
+      "keywords": [
+        "goose party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Blow Up Microphones For Kids Party",
+      "keywords": [
+        "blow up microphones for kids party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.0)"
+    },
+    {
+      "trend_name": "Rent Chairs For Party",
+      "keywords": [
+        "rent chairs for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Portable Party Speakers",
+      "keywords": [
+        "portable party speakers"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.3)"
+    },
+    {
+      "trend_name": "Black Cocktail Party",
+      "keywords": [
+        "black cocktail party shoes"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Kid Party Favors That Are Not Junk",
+      "keywords": [
+        "kid party favors that are not junk"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.1)"
+    },
+    {
+      "trend_name": "Pizza Stands For Party",
+      "keywords": [
+        "pizza stands for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.0)"
+    },
+    {
+      "trend_name": "Uno Party",
+      "keywords": [
+        "uno themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Mini Champagne Bottle Party",
+      "keywords": [
+        "mini champagne bottle party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Food Warmer For Party",
+      "keywords": [
+        "food warmer for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Bulk Party Candy",
+      "keywords": [
+        "bulk party candy"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.9)"
+    },
+    {
+      "trend_name": "Placecards For Dinner Party",
+      "keywords": [
+        "placecards for dinner party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 68.0)"
+    },
+    {
+      "trend_name": "K Pop Party",
+      "keywords": [
+        "k pop party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "K Pop Demon Hunter Party",
+      "keywords": [
+        "k pop demon hunter party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Ultimate Assorted Candy Party Mix - 2 Lb Bag - Mega Variety Bulk Assortment - Individually Wrapped C",
+      "keywords": [
+        "ultimate assorted candy party mix - 2 lb bag - mega variety bulk assortment - individually wrapped c"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Craft Party Favors For Kids",
+      "keywords": [
+        "craft party favors for kids"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.2)"
+    },
+    {
+      "trend_name": "Women'S Leopard Print Satin Maxi Skirt High Waisted Elastic Waistband Silk A-Line Casual Party 2025",
+      "keywords": [
+        "women's leopard print satin maxi skirt high waisted elastic waistband silk a-line casual party 2025"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Pumpkin Bowls For Party",
+      "keywords": [
+        "pumpkin bowls for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Sticky Gecko Party",
+      "keywords": [
+        "sticky gecko party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    },
+    {
+      "trend_name": "Feather Boa Party Pack",
+      "keywords": [
+        "feather boa party pack"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.1)"
+    },
+    {
+      "trend_name": "Blue Bow Party",
+      "keywords": [
+        "blue bow party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Xiaomi Sound Party",
+      "keywords": [
+        "xiaomi sound party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 68.5)"
+    },
+    {
+      "trend_name": "Cheetah Print And Red Party",
+      "keywords": [
+        "cheetah print and red party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Diamonds And Pearls Party",
+      "keywords": [
+        "diamonds and pearls party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Microphones Party Favor",
+      "keywords": [
+        "microphones party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Sprunki Party",
+      "keywords": [
+        "sprunki party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Big Numbers For Party",
+      "keywords": [
+        "big numbers for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 67.2)"
+    },
+    {
+      "trend_name": "Party Animals",
+      "keywords": [
+        "party animals baseball jersey"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "The Big One Party",
+      "keywords": [
+        "the big one hunting party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Zeagoo Women Black Silk Midi Skirts Casual Satin Skirts Zipper Summer Long Skirts For Women Party Si",
+      "keywords": [
+        "zeagoo women black silk midi skirts casual satin skirts zipper summer long skirts for women party si"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 70.2)"
+    },
+    {
+      "trend_name": "Block Party Tower Game",
+      "keywords": [
+        "block party tower game"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    },
+    {
+      "trend_name": "Bulk Party Favors For Teens",
+      "keywords": [
+        "bulk party favors for teens"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 65.9)"
+    },
+    {
+      "trend_name": "Black And Orange Party",
+      "keywords": [
+        "black and orange party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Tiny Penisis Party",
+      "keywords": [
+        "tiny penisis party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier (score: 66.5)"
+    }
+  ],
+  "kids_party_trends": [
+    {
+      "trend_name": "Winter Onederland Party",
+      "keywords": [
+        "winter onederland party favors",
+        "winter onederland party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Emerging trend for 1st birthdays with a winter theme, combining winter aesthetics with the popular 'Onederland' concept."
+    },
+    {
+      "trend_name": "Onederland Party",
+      "keywords": [
+        "onederland party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A whimsical theme for 1st birthdays, playing on the 'Wonderland' concept."
+    },
+    {
+      "trend_name": "Oneder the Sea Party",
+      "keywords": [
+        "oneder the sea party decorations boy"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "A nautical and fantasy-themed 1st birthday party, appealing to parents looking for unique under-the-sea experiences."
+    },
+    {
+      "trend_name": "Young Wild and Three Party",
+      "keywords": [
+        "young wild and three party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "A playful and adventurous theme for 3rd birthdays, focusing on the 'wild' aspect of young children."
+    },
+    {
+      "trend_name": "Rose Gold Party",
+      "keywords": [
+        "rose gold sweet 16 party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.8)"
+    }
+  ],
+  "general_party_trends": [
+    {
+      "trend_name": "Football Party",
+      "keywords": [
+        "football party balloon arch",
+        "football themed party decorations",
+        "football party supplies",
+        "football party",
+        "football party decorations",
+        "football party bags",
+        "football party favors",
+        "football decorations for party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Merged football party trends; covers supplies, decor, favors, and balloon arch intent."
+    },
+    {
+      "trend_name": "Friendsmas Party",
+      "keywords": [
+        "friendsmas party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Emerging trend for holiday gatherings among friends, similar to Friendsgiving."
+    },
+    {
+      "trend_name": "Baby Shower",
+      "keywords": [
+        "babyshower.girl party decoration",
+        "bulk party favors for baby shower",
+        "party decorations baby shower",
+        "baby shower party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Consistent demand for baby showers, opportunity to offer gender-specific and neutral themes."
+    },
+    {
+      "trend_name": "Nurse Graduation Party",
+      "keywords": [
+        "nurse graduation party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Growing trend for celebrating nursing graduates, opportunity for themed decorations."
+    },
+    {
+      "trend_name": "Friendsgiving Party",
+      "keywords": [
+        "friendsgiving party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Popular alternative to traditional Thanksgiving, focus on casual and friendly themes."
+    },
+    {
+      "trend_name": "Tailgate Party",
+      "keywords": [
+        "tailgate party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Popular for sports events, especially football, focus on outdoor and casual themes."
+    },
+    {
+      "trend_name": "Superbowl Party",
+      "keywords": [
+        "superbowl party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Sports-event extension of Football/Tailgate; single strong head keyword present."
+    }
+  ],
+  "licensed_ip_trends": [
+    {
+      "trend_name": "Minecraft Adventure Party",
+      "keywords": [
+        "minecraft party boxes",
+        "minecraft party favor packs",
+        "minecraft party favors",
+        "minecraft sunglasses party favors",
+        "minecraft swords party favors",
+        "minecraft party favor boxes",
+        "minecraft decorations party",
+        "minecraft cups party favors",
+        "minecraft boxes party decor",
+        "minecraft party tableware",
+        "minecraft party banner",
+        "minecraft party favors for kids 8-12",
+        "minecraft party hats",
+        "minecraft bags party",
+        "minecraft party decorations",
+        "minecraft party supplies"
+      ],
+      "signal_strength": "high",
+      "can_produce": false,
+      "notes": "Strong demand for Minecraft-themed parties; opportunity to create pixelated adventure themes.",
+      "adjacent_opportunity": "Generic pixel/voxel adventure party themes; block-building game aesthetic"
+    },
+    {
+      "trend_name": "Princess Celebration",
+      "keywords": [
+        "princess party invitations",
+        "princess party favors for boys and girls",
+        "princess bubbles party favors",
+        "princess party activities",
+        "disney princess party decorations",
+        "princess tiana party supplies",
+        "disney princess party backdrops",
+        "disney princess party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": false,
+      "notes": "High demand for princess parties; capture with generic royal and fairy tale themes.",
+      "adjacent_opportunity": "Generic princess/royal tea party; castle, tiara, and fairy-tale motifs (non-Disney)"
+    },
+    {
+      "trend_name": "K-Pop Demon Hunters Party",
+      "keywords": [
+        "kpop demon hunters party favors",
+        "k pop demon hunters party decorations",
+        "kpop demon hunters party",
+        "kpop demon hunters party decorations",
+        "kpop demon hunters party supplies",
+        "kpop demon hunters party bags",
+        "kpop demon hunters party favor",
+        "party favors kpop demon hunters",
+        "demon hunters party",
+        "demon hunter party supplies",
+        "k pop demon hunter party favors",
+        "kpop demon hunter party favors",
+        "k pop demon hunters party favors",
+        "kpop demon hunters party plates",
+        "kpop demon hunters party invitations",
+        "kpop demon hunters party decor",
+        "kpop demon hunter party supplies",
+        "kpop demon hunter party bags",
+        "k pop demon hunter party"
+      ],
+      "signal_strength": "high",
+      "can_produce": false,
+      "notes": "Merged duplicate occurrences across categories; emerging trend combining K-Pop and fantasy elements.",
+      "adjacent_opportunity": "Generic idol-pop + fantasy hunter theme (non-branded); neon concert + monster-hunter motifs"
+    },
+    {
+      "trend_name": "Wicked Witch Party",
+      "keywords": [
+        "wicked party favors",
+        "wicked party decorations",
+        "wicked party decor",
+        "wicked themed party decorations",
+        "wicked party plates",
+        "wicked themed party favors",
+        "wicked party supplies",
+        "wicked party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Interest in Wicked-themed parties; potential in generic witchcraft and magical themes.",
+      "adjacent_opportunity": "Generic green/black witch glam party; spellbook and potion aesthetics"
+    },
+    {
+      "trend_name": "Lilo & Stitch Beach Party",
+      "keywords": [
+        "lilo and stitch party games",
+        "lilo and stitch party plates",
+        "lelo and stitch party decorations",
+        "liko and stitch party decorations",
+        "lilo stitch party favors",
+        "lilo and stitch party decorations",
+        "lilo and stitch party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Capture the tropical and beach vibe with Hawaiian and surfing themes.",
+      "adjacent_opportunity": "Generic Hawaiian surf beach party; hibiscus, palm, and tiki motifs (non-branded)"
+    },
+    {
+      "trend_name": "Gabby's Dollhouse Party",
+      "keywords": [
+        "gaby's dollhouse party",
+        "gabbys dollhouse party favors",
+        "gabby doll house party plates",
+        "gabby dollhouse party decorations",
+        "gabbys dollhouse decorations party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Focus on dollhouse and miniature themes with pastel color palettes.",
+      "adjacent_opportunity": "Generic pastel dollhouse/miniature cat-themed party (non-branded)"
+    },
+    {
+      "trend_name": "Barbie Dream Party",
+      "keywords": [
+        "barbie theme party set",
+        "barbie dreamhouse pool party",
+        "barbie party decorations",
+        "barbie party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "High interest in Barbie; opportunity in fashion and glam themes.",
+      "adjacent_opportunity": "Generic pink glam fashion party; runway/beauty icons (non-branded)"
+    },
+    {
+      "trend_name": "Superhero Adventure Party",
+      "keywords": [
+        "superman party favors",
+        "super hero party favors",
+        "spidey and friends party bags",
+        "spidey and friends party favors",
+        "spiderman party decorations",
+        "spiderman party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Superhero parties are popular; focus on generic superhero and comic themes.",
+      "adjacent_opportunity": "Generic comic-book hero party; capes/masks/city skyline (non-licensed)"
+    },
+    {
+      "trend_name": "Anime Fantasy Party",
+      "keywords": [
+        "demon slayer party decorations",
+        "demon hunter party favors",
+        "demon hunter party decorations",
+        "demon hunter party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Anime and fantasy elements are trending; explore generic fantasy warrior themes.",
+      "adjacent_opportunity": "Generic anime-style warrior vs demons party; katana + crest motifs (non-branded)"
+    },
+    {
+      "trend_name": "Squid Game Challenge Party",
+      "keywords": [
+        "squid game party favors",
+        "squid game party",
+        "squid games party decorations",
+        "squid game party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Interest in Squid Game; create challenge and survival game themes.",
+      "adjacent_opportunity": "Generic 'survival challenge games' party; geometric guards + game arena motifs (non-branded)"
+    },
+    {
+      "trend_name": "Disney Zombies Party",
+      "keywords": [
+        "zombies 4 party decorations",
+        "disney zombies 4 party decorations",
+        "disney zombies party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Capitalize on zombie and monster themes for a fun, spooky party.",
+      "adjacent_opportunity": "Generic neon zombie/monster high school party (non-Disney)"
+    },
+    {
+      "trend_name": "Alice in Wonderland Tea Party",
+      "keywords": [
+        "alice and wonderland party decorations",
+        "alice in wonderland party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Alice in Wonderland themes are popular; explore whimsical and fantasy elements.",
+      "adjacent_opportunity": "Generic whimsical tea party; clocks, rabbits, mushrooms (non-branded)"
+    },
+    {
+      "trend_name": "How to Train Your Dragon Adventure",
+      "keywords": [
+        "how to train your dragon party decorations",
+        "how to train your dragon party favors",
+        "how to train your dragon party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Focus on dragon and medieval adventure themes for a magical party.",
+      "adjacent_opportunity": "Generic dragon rider/medieval fantasy party (non-branded)"
+    },
+    {
+      "trend_name": "Monsters University Bash",
+      "keywords": [
+        "monsters university party decorations",
+        "monsters inc party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Capture the fun of monster-themed parties with a university twist.",
+      "adjacent_opportunity": "Generic cute monsters + campus/varsity party (non-branded)"
+    },
+    {
+      "trend_name": "Minnie Mouse Tea Party",
+      "keywords": [
+        "mini mouse party bags",
+        "minnie tea party set",
+        "minnie mouse party balloons",
+        "minnie mouse party decorations",
+        "minnie mouse party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Minnie Mouse is a classic; explore polka dot and bow-tie themes.",
+      "adjacent_opportunity": "Generic polka-dot bow tea party; red/black/pink palette (non-Disney)"
+    },
+    {
+      "trend_name": "Sesame Street Celebration",
+      "keywords": [
+        "sesame street party plates",
+        "sesame street party decorations",
+        "sesame street party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Focus on educational and colorful themes for a fun kids' party.",
+      "adjacent_opportunity": "Generic alphabet/learning street party; bright primary colors (non-branded)"
+    },
+    {
+      "trend_name": "Toy Story Adventure",
+      "keywords": [
+        "toy story party decorations",
+        "toy story party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Toy Story is iconic; explore cowboy and space themes.",
+      "adjacent_opportunity": "Generic cowboy + space ranger mashup party (non-branded)"
+    },
+    {
+      "trend_name": "Hello Kitty Sweet Party",
+      "keywords": [
+        "hello kitty party goodie bags",
+        "hello kitty party favors",
+        "hello kitty party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Hello Kitty is beloved; focus on cute and pastel themes.",
+      "adjacent_opportunity": "Generic kawaii pastel cat party; bows + sweets (non-branded)"
+    },
+    {
+      "trend_name": "Pokemon Trainer Party",
+      "keywords": [
+        "pokemon party favors",
+        "pokemon party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Pokemon remains popular; explore monster catching and adventure themes.",
+      "adjacent_opportunity": "Generic creature-collector trainer party; badges + adventure map (non-branded)"
+    },
+    {
+      "trend_name": "Star Wars Galactic Party",
+      "keywords": [
+        "star wars party decorations",
+        "star wars party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Star Wars is iconic; focus on space and sci-fi elements.",
+      "adjacent_opportunity": "Generic space opera party; lasers, planets, starships (non-branded)"
+    },
+    {
+      "trend_name": "Moana Island Adventure",
+      "keywords": [
+        "moana party favors",
+        "moana party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Moana's island setting is perfect for tropical and ocean-themed parties.",
+      "adjacent_opportunity": "Generic Polynesian-inspired island/ocean adventure party (non-branded)"
+    },
+    {
+      "trend_name": "Frozen Winter Wonderland",
+      "keywords": [
+        "frozen party decorations",
+        "frozen party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Frozen remains popular; explore winter and ice princess themes.",
+      "adjacent_opportunity": "Generic winter snow-queen party; ice crystals + snowflakes (non-Disney)"
+    },
+    {
+      "trend_name": "Roblox Gamer Party",
+      "keywords": [
+        "roblox party decorations",
+        "roblox party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Roblox is a hit with kids; focus on virtual and gaming themes.",
+      "adjacent_opportunity": "Generic blocky gamer/virtual world party (non-branded)"
+    },
+    {
+      "trend_name": "Spongebob Undersea Party",
+      "keywords": [
+        "spongebob party favors",
+        "spongebob party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Spongebob's undersea setting is perfect for nautical and beach themes.",
+      "adjacent_opportunity": "Generic cartoon undersea/beach party; coral + jellyfish motifs (non-branded)"
+    },
+    {
+      "trend_name": "Harry Potter Wizarding Party",
+      "keywords": [
+        "harry potter party",
+        "harry potter party decorations",
+        "harry potter party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Harry Potter's wizarding world is perfect for magical and enchanted themes.",
+      "adjacent_opportunity": "Generic wizard school party; wands, houses, potions (non-branded)"
+    },
+    {
+      "trend_name": "Paw Patrol Rescue Party",
+      "keywords": [
+        "paw patrol party favors",
+        "paw patrol party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Paw Patrol's rescue missions are great for adventure and puppy themes.",
+      "adjacent_opportunity": "Generic rescue pups party; badges + vehicles (non-branded)"
+    },
+    {
+      "trend_name": "Bluey Australian Adventure",
+      "keywords": [
+        "bluey cutouts for party",
+        "bluey party favors",
+        "bluey party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Bluey's Australian setting is ideal for animal and adventure themes.",
+      "adjacent_opportunity": "Generic family dog cartoon party; backyard play theme (non-branded)"
+    },
+    {
+      "trend_name": "Retro Disco Party",
+      "keywords": [
+        "inflatable disco party tent"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Retro disco theme for nostalgic parties; focus on 70s and 80s aesthetics."
+    },
+    {
+      "trend_name": "Mario Party Switch 2",
+      "keywords": [
+        "mario party switch 2"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Auto-promoted: RISING tier with high score (65.3). RISING tier keyword. Trend name derived from keyword",
+      "adjacent_opportunity": "Generic family party video game night; board-game-like mini-game party theme (non-Nintendo)"
+    },
+    {
+      "trend_name": "Dtmf Bad Bunny Party",
+      "keywords": [
+        "dtmf bad bunny party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Music artist/album-tour related party decor searches; treat as licensed/personality IP.",
+      "adjacent_opportunity": "Generic Latin trap/reggaeton club party aesthetic; tropical neon + bunny-free motifs"
+    },
+    {
+      "trend_name": "Super Bowl Party",
+      "keywords": [
+        "super bowl party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Parent Trap Party",
+      "keywords": [
+        "parent trap party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Movie title referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic summer camp/twins reunion party; preppy lakehouse aesthetic (non-branded)"
+    },
+    {
+      "trend_name": "Sandlot Party",
+      "keywords": [
+        "sandlot party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Movie title referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic backyard baseball nostalgia party; vintage field aesthetic (non-branded)"
+    },
+    {
+      "trend_name": "Mission Impossible Party",
+      "keywords": [
+        "mission impossible party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Film franchise referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic spy/agent mission party; red lasers + dossier theme (non-branded)"
+    },
+    {
+      "trend_name": "Talladega Nights Party",
+      "keywords": [
+        "talladega nights party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Movie title referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic NASCAR/racing comedy night party; checkered flags (non-branded)"
+    },
+    {
+      "trend_name": "El Chavo Del Ocho Party",
+      "keywords": [
+        "el chavo del ocho party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "TV show referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic retro Latin sitcom/courtyard party; stripes + playful props (non-branded)"
+    },
+    {
+      "trend_name": "Monopoly Party",
+      "keywords": [
+        "monopoly decorations party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Board game brand referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic money/casino board-game night theme; faux currency + property deeds (non-branded)"
+    },
+    {
+      "trend_name": "Super Kitties Party",
+      "keywords": [
+        "super kitties party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Kids media brand referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic superhero cats party; capes + paw badges (non-branded)"
+    },
+    {
+      "trend_name": "Fancy Nancy Party",
+      "keywords": [
+        "fancy nancy party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Children's media/book/TV brand referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic fancy tea + Paris chic kids party; boas + tiaras (non-branded)"
+    },
+    {
+      "trend_name": "Miss Rachel Party",
+      "keywords": [
+        "miss rachel party decorations",
+        "ms rachel party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Online creator/children's channel referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic toddler learning/music time party; bright shapes + singalong (non-branded)"
+    },
+    {
+      "trend_name": "Smurf Party",
+      "keywords": [
+        "smurf party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Entertainment IP referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic blue forest gnomes party; mushroom village (non-branded)"
+    },
+    {
+      "trend_name": "The Summer I Turned Pretty Party",
+      "keywords": [
+        "summer i turned pretty party decorations",
+        "the summer i turned pretty party decor",
+        "the summer i turned pretty party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "TV/streaming series referenced; treat as licensed IP query cluster.",
+      "adjacent_opportunity": "Generic coastal teen summer party; beach bonfire + preppy pastels (non-branded)"
+    },
+    {
+      "trend_name": "Love Island Bachelorette",
+      "keywords": [
+        "love island bachelorette party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Reality TV show referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic tropical villa romance bachelorette; neon signs + palm leaves (non-branded)"
+    },
+    {
+      "trend_name": "Survivor Party",
+      "keywords": [
+        "survivor party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Reality TV show referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic 'island survival challenge' party; torches + tribal patterns (non-branded)"
+    },
+    {
+      "trend_name": "Taco Bell Party",
+      "keywords": [
+        "taco bell party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": false,
+      "notes": "Restaurant brand referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic late-night tacos/drive-thru fiesta party; neon + fast-food parody (non-branded)"
+    },
+    {
+      "trend_name": "Happy Gilmore Party",
+      "keywords": [
+        "happy gilmore party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": false,
+      "notes": "Movie title referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic golf comedy party; hockey jersey vibes + putting green (non-branded)"
+    },
+    {
+      "trend_name": "Ryder Cup Party",
+      "keywords": [
+        "ryder cup party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": false,
+      "notes": "Sports event brand/trademark referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic international golf tournament watch party; flags + green fairway motifs (non-branded)"
+    },
+    {
+      "trend_name": "Philadelphia Eagles Party",
+      "keywords": [
+        "philadelphia eagles party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "NFL team referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic green/white football fan party; tailgate motifs (non-team-specific)"
+    },
+    {
+      "trend_name": "Detroit Lions Party",
+      "keywords": [
+        "detroit lions party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "NFL team referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic blue/silver football fan party; tailgate motifs (non-team-specific)"
+    },
+    {
+      "trend_name": "Alabama Football Party",
+      "keywords": [
+        "alabama football party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "College team referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic crimson/white college football party; tailgate motifs (non-team-specific)"
+    },
+    {
+      "trend_name": "Miami Hurricanes Party",
+      "keywords": [
+        "miami hurricanes party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": false,
+      "notes": "College team referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic orange/green college football party; tailgate motifs (non-team-specific)"
+    },
+    {
+      "trend_name": "Mamma Mia Bachelorette",
+      "keywords": [
+        "mama mia bachelorette party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": false,
+      "notes": "Movie/musical title referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic Greek island pop party; disco + coastal blue/white (non-branded)"
+    },
+    {
+      "trend_name": "Diary Of A Wimpy Kid Party Pooper",
+      "keywords": [
+        "diary of a wimpy kid party pooper"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Book/movie franchise referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic middle-school doodle/comic diary party; black-white sketch aesthetic (non-branded)"
+    },
+    {
+      "trend_name": "Waiting To Exhale Party",
+      "keywords": [
+        "waiting to exhale theme party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": false,
+      "notes": "Movie title referenced; moved to licensed IP.",
+      "adjacent_opportunity": "Generic 90s women\u2019s empowerment movie night; candle + spa + lounge aesthetic (non-branded)"
+    },
+    {
+      "trend_name": "Sopranos Party",
+      "keywords": [
+        "sopranos party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Monster Jam Party",
+      "keywords": [
+        "monster jam party balloons",
+        "monster jam party plates"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Home Alone Party",
+      "keywords": [
+        "home alone party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Indiana Jones Party",
+      "keywords": [
+        "indiana jones party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Wicked Party",
+      "keywords": [
+        "wicked decorations party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Little Mermaid Party",
+      "keywords": [
+        "little mermaid party bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.8)"
+    },
+    {
+      "trend_name": "Kpop Demon Hunters Party",
+      "keywords": [
+        "kpop demon hunters party favor bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Tiana Party",
+      "keywords": [
+        "tiana party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Disney Party",
+      "keywords": [
+        "disney party favors bulk",
+        "disney themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Kpop Party",
+      "keywords": [
+        "kpop party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "K Pop Party",
+      "keywords": [
+        "k pop party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "K Pop Demon Hunters Party",
+      "keywords": [
+        "k pop demon hunters party plates",
+        "k pop demon hunters party bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Toothless Party",
+      "keywords": [
+        "toothless party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Baby Shark Party",
+      "keywords": [
+        "baby shark party balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Mickey Mouse Party",
+      "keywords": [
+        "mickey mouse plates and cups set party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "K Pop Demon Hunter Party",
+      "keywords": [
+        "k pop demon hunter party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Mini Mouse Party",
+      "keywords": [
+        "mini mouse party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Peppa Pig Party",
+      "keywords": [
+        "peppa pig: pumpkin party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    },
+    {
+      "trend_name": "Mine Craft Party",
+      "keywords": [
+        "mine craft party decoration"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Minecraft Party",
+      "keywords": [
+        "minecraft stickers party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Zootopia Party",
+      "keywords": [
+        "zootopia party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    }
+  ],
+  "color_story_trends": [
+    {
+      "trend_name": "Pink Bow Party",
+      "keywords": [
+        "pink bow party favors",
+        "pink bow party plates",
+        "pink bow party favor bags",
+        "pink bow themed party decorations",
+        "pink bow party decor"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Emerging trend with strong demand for cohesive pink bow themed parties."
+    },
+    {
+      "trend_name": "Lavender Party",
+      "keywords": [
+        "lavender plates for party"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "New trend with potential for growth in pastel and calming color palettes."
+    },
+    {
+      "trend_name": "Red Party",
+      "keywords": [
+        "red party accessories",
+        "red party decorations",
+        "red tea party hat",
+        "red party woo balloons"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Merged Red Party entries across categories; includes accessories, decor, and balloon searches."
+    },
+    {
+      "trend_name": "Pastel Party",
+      "keywords": [
+        "pastel party streamers",
+        "pastel party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Soft color palette ideal for baby showers and spring celebrations."
+    },
+    {
+      "trend_name": "Sage Green Party",
+      "keywords": [
+        "sage green party favors",
+        "pink and sage green party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Trendy color combination for modern and elegant events."
+    },
+    {
+      "trend_name": "Orange Party",
+      "keywords": [
+        "orange party decorations",
+        "orange party streamers",
+        "orange glitter party decor",
+        "orange plates for party",
+        "orange party top",
+        "orange party",
+        "party woo orange balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged Orange Party entries across categories; includes apparel/top and balloons queries."
+    },
+    {
+      "trend_name": "Teal and Orange Party",
+      "keywords": [
+        "teal and orange party decorations",
+        "orange and teal party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Unique color pairing for dynamic and lively party settings."
+    },
+    {
+      "trend_name": "Burgundy and Gold Party",
+      "keywords": [
+        "burgundy and gold party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Rich and luxurious color scheme for upscale events."
+    },
+    {
+      "trend_name": "Red and Cheetah Party",
+      "keywords": [
+        "red and cheetah party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Bold and adventurous theme for unique party experiences."
+    },
+    {
+      "trend_name": "Mint Green Party",
+      "keywords": [
+        "mint green party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Fresh and calming color choice for spring and garden parties."
+    },
+    {
+      "trend_name": "Gold Party",
+      "keywords": [
+        "gold party tops",
+        "gold accessories party",
+        "gold party woo balloons",
+        "gold party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Timeless and elegant theme for celebrations like New Year's Eve."
+    },
+    {
+      "trend_name": "Silver Party",
+      "keywords": [
+        "silver tops for women party",
+        "party woo silver balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Chic and modern color for sophisticated gatherings."
+    },
+    {
+      "trend_name": "Pink Party",
+      "keywords": [
+        "pink party plates and napkins",
+        "pink party decorations",
+        "pink party woo balloons",
+        "pink plates for party",
+        "pink party plates",
+        "pink party favors",
+        "pink decorations for party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Popular choice for birthdays, baby showers, and gender reveal parties."
+    },
+    {
+      "trend_name": "Black Party",
+      "keywords": [
+        "black party decorations",
+        "black party plates set",
+        "black plastic bowls for party",
+        "black bowls for party",
+        "black bow party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged Black Party entries across categories; includes bowls and bow sub-intent."
+    },
+    {
+      "trend_name": "Blue Party",
+      "keywords": [
+        "blue party woo balloons",
+        "blue party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Classic color for baby showers and nautical themes."
+    },
+    {
+      "trend_name": "Pink Scream Party",
+      "keywords": [
+        "scream party decorations pink",
+        "pink scream party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Unique niche theme with potential for Halloween or horror-themed events."
+    },
+    {
+      "trend_name": "Cielito Lindo Party",
+      "keywords": [
+        "cielito lindo party decorations",
+        "cielito lindo party favors",
+        "cielito lindo party decoration pink"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates across categories; cultural theme with vibrant festive decorations."
+    },
+    {
+      "trend_name": "Black and Gold Party",
+      "keywords": [
+        "black and gold party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Elegant and timeless color combination for formal events."
+    },
+    {
+      "trend_name": "Blue and Gold Party",
+      "keywords": [
+        "blue and gold party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Regal and sophisticated theme for upscale celebrations."
+    },
+    {
+      "trend_name": "Red and Black Party",
+      "keywords": [
+        "red and black party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Dramatic and bold color scheme for dynamic events."
+    },
+    {
+      "trend_name": "Green Party",
+      "keywords": [
+        "green party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Eco-friendly and nature-inspired theme for outdoor events."
+    },
+    {
+      "trend_name": "Iridescent Party",
+      "keywords": [
+        "iridescent party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Trendy and whimsical theme for modern and chic parties."
+    },
+    {
+      "trend_name": "Purple Party",
+      "keywords": [
+        "purple party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Royal and luxurious color choice for elegant events."
+    },
+    {
+      "trend_name": "Olive Green Party",
+      "keywords": [
+        "olive green party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Earthy and sophisticated theme for rustic and bohemian events."
+    },
+    {
+      "trend_name": "Brown Party",
+      "keywords": [
+        "brown decorations for party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rescued in final pass: HOT tier (score: 77.5)"
+    }
+  ],
+  "aesthetic_motif_trends": [
+    {
+      "trend_name": "Tea Party",
+      "keywords": [
+        "tea party accessories for woman",
+        "tea party centerpieces",
+        "tea party gifts for women",
+        "dove garden tea party",
+        "tea party fascinator",
+        "tea party set for toddlers",
+        "tea party set for girls",
+        "fascinators for women tea party",
+        "cut throat tea party",
+        "tea party heels",
+        "classy tea party attire",
+        "little girls tea party set",
+        "garden tea party dove",
+        "tea party skirt",
+        "tea party hats for little girls",
+        "gloves for tea party",
+        "tea party play set",
+        "tea party hat for women",
+        "girl tea party set",
+        "fall tea party",
+        "paper tea party set",
+        "tea party tiered serving trays",
+        "tea party decorations",
+        "girls tea party hat",
+        "vintage tea party hats",
+        "floral tea party centerpieces",
+        "tea party cake decorations",
+        "tea party napkins disposable",
+        "tea party paper plates and cups",
+        "tea party toys",
+        "tea party goodie bags",
+        "tea party sets",
+        "tea party cake stands",
+        "tea party cups and plates",
+        "tea party must haves",
+        "tea party head piece",
+        "tea party kids",
+        "tea party hat and gloves",
+        "tea party favors",
+        "tea party accessories for women",
+        "tea party set",
+        "tea party hats",
+        "fascinators hats for women tea party",
+        "blue tea party hat",
+        "tea party hat",
+        "tea party hats for women",
+        "ladies tea party hats",
+        "fastenators, hat tea party",
+        "tea party for little girls"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Consistent demand for tea party themes, popular for children's and adult gatherings."
+    },
+    {
+      "trend_name": "Jungle Safari Party",
+      "keywords": [
+        "jungle theme party decorations",
+        "jungle safari party decorations",
+        "safari themed party favors",
+        "safari party favor bags",
+        "jungle themed party favors",
+        "jungle party decorations",
+        "jungle animal party favors",
+        "jungle theme party favors",
+        "safari themed party decorations",
+        "jungle themed party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Popular for children's parties, offering a wide range of animal and adventure-themed decorations."
+    },
+    {
+      "trend_name": "Princess Party",
+      "keywords": [
+        "princess party decorations",
+        "princess decorations for party",
+        "princess gift bags party favor",
+        "princess party hats",
+        "princess themed party favors",
+        "princess party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Classic theme for young girls' birthday parties, focusing on fantasy and royalty."
+    },
+    {
+      "trend_name": "Glow Party",
+      "keywords": [
+        "glow dance party supplies",
+        "black light party decorations",
+        "glow sticks bulk party pack",
+        "glow cups for party",
+        "black light for party",
+        "party glow sticks foam",
+        "glow party supplies",
+        "glow party favors",
+        "glow in the dark party favors",
+        "glow party decorations",
+        "glow party",
+        "glow in the dark party supplies",
+        "black lights for glow party",
+        "neon balloons for glow party"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Rising trend for all ages, especially popular for teen and young adult parties. Consolidated shared neon-balloon query here."
+    },
+    {
+      "trend_name": "Disco Party",
+      "keywords": [
+        "disco ball party lights",
+        "discoball party decorations",
+        "party disco ball",
+        "party disco light",
+        "disco ball cups for party",
+        "disco party cups",
+        "disco party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged disco trends; includes lighting + drinkware + decor intent."
+    },
+    {
+      "trend_name": "Dinosaur Party",
+      "keywords": [
+        "dino eggs party favors",
+        "dinosaur party favors",
+        "dinosaur party favors bags",
+        "dinosaur party backdrop",
+        "dinosaur bubbles party favors",
+        "adopt a dinosaur party favor",
+        "dinosaur cups for kids party",
+        "dinosaur party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Evergreen theme for children's parties, appealing to young dinosaur enthusiasts."
+    },
+    {
+      "trend_name": "Luau Party",
+      "keywords": [
+        "luau party grass skirts",
+        "leis for luau party",
+        "luau party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Tropical theme popular for summer gatherings and beach-themed events."
+    },
+    {
+      "trend_name": "Fiesta Party",
+      "keywords": [
+        "fiesta themed party decorations",
+        "fiesta party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Vibrant and colorful theme suitable for various celebrations."
+    },
+    {
+      "trend_name": "Mermaid Party",
+      "keywords": [
+        "mermaid slime party favors",
+        "mermaid party favors",
+        "mermaid party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Fantasy theme popular with young children, especially girls."
+    },
+    {
+      "trend_name": "Under the Sea Party",
+      "keywords": [
+        "under the sea party supplies",
+        "under the sea party decorations",
+        "under the sea party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Aquatic theme with broad appeal for children's parties."
+    },
+    {
+      "trend_name": "80s Party",
+      "keywords": [
+        "80s party attire for men",
+        "80s party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Retro theme with nostalgic appeal for adult parties."
+    },
+    {
+      "trend_name": "70s Party",
+      "keywords": [
+        "70s dance party",
+        "70s party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Retro theme celebrating the disco era, popular for themed events."
+    },
+    {
+      "trend_name": "Sleepover Party",
+      "keywords": [
+        "sleep over party supplies for girls",
+        "sleepover party supplies for women",
+        "sleepover party supplies",
+        "slumber party supplies",
+        "slumber party supplies for girls"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Casual and fun theme for children's and teen gatherings."
+    },
+    {
+      "trend_name": "Western Party",
+      "keywords": [
+        "western themed party decorations",
+        "western party decorations",
+        "cowboy party decorations",
+        "rodeo party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Classic theme with enduring popularity for themed events."
+    },
+    {
+      "trend_name": "Neon Party",
+      "keywords": [
+        "neon party supplies",
+        "neon party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Bright and vibrant theme, popular for night events and clubs. Removed shared neon-balloon query to avoid duplication."
+    },
+    {
+      "trend_name": "Circus Party",
+      "keywords": [
+        "pastel circus party decorations",
+        "circus theme party decorations",
+        "carnival theme party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Fun and whimsical theme suitable for children's parties."
+    },
+    {
+      "trend_name": "Masquerade Party",
+      "keywords": [
+        "masquerade party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Elegant theme for formal events and gatherings."
+    },
+    {
+      "trend_name": "Ice Cream Party",
+      "keywords": [
+        "ice cream party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Sweet and playful theme ideal for summer parties."
+    },
+    {
+      "trend_name": "Construction Party",
+      "keywords": [
+        "construction party decorations",
+        "construction party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Popular theme for young children, especially boys."
+    },
+    {
+      "trend_name": "Casino Party",
+      "keywords": [
+        "casino party decorations",
+        "casino theme party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Glamorous theme for adult parties and fundraisers."
+    },
+    {
+      "trend_name": "Hollywood Party",
+      "keywords": [
+        "hollywood theme party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Glitzy theme for red carpet events and movie nights."
+    },
+    {
+      "trend_name": "Space Party",
+      "keywords": [
+        "space themed party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Futuristic theme with appeal for science and space enthusiasts."
+    },
+    {
+      "trend_name": "Tropical Party",
+      "keywords": [
+        "tropical party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Relaxed and vibrant theme, perfect for summer and beach parties."
+    },
+    {
+      "trend_name": "Pirate Party",
+      "keywords": [
+        "pirate party props",
+        "pirate party decorations",
+        "pirate party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged pirate trends; includes props, decor, and favor intent."
+    },
+    {
+      "trend_name": "Fairy Party",
+      "keywords": [
+        "fairy party favor bags",
+        "fairy party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Magical theme appealing to young children, especially girls."
+    },
+    {
+      "trend_name": "Candyland Party",
+      "keywords": [
+        "candyland party supplies",
+        "candyland party decorations",
+        "candy land party decoration"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Sweet and colorful theme, ideal for children's parties."
+    },
+    {
+      "trend_name": "Retro Party",
+      "keywords": [
+        "retro party decor",
+        "y2k party decorations",
+        "2000s party decorations",
+        "90s party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Nostalgic themes for various decades, popular for themed events."
+    },
+    {
+      "trend_name": "Rainbow Unicorn Party",
+      "keywords": [
+        "rainbow unicorn party favors",
+        "boy unicorn party favors"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Auto-promoted: HOT tier (score: 80.5). HOT tier keyword"
+    },
+    {
+      "trend_name": "Animal Party",
+      "keywords": [
+        "animal party plates",
+        "dog decorations for party",
+        "capybara party supplies"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Auto-promoted: HOT tier (score: 77.5). HOT tier keyword"
+    },
+    {
+      "trend_name": "Butterfly Party",
+      "keywords": [
+        "butterfly decorations for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Garden Party",
+      "keywords": [
+        "garden party bag",
+        "garden party attire"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Moo Moos And Margaritas Party",
+      "keywords": [
+        "moomoo and margarita party decorations",
+        "moo moos and margaritas party decorations",
+        "moo moos and margaritas party",
+        "moo moo and margarita party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates across categories; quirky farm-meets-margaritas theme."
+    },
+    {
+      "trend_name": "Dance Party",
+      "keywords": [
+        "dance party button for classroom",
+        "toddler dance party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged duplicates; includes classroom button and toddler variants."
+    },
+    {
+      "trend_name": "Enchanted Forest Party",
+      "keywords": [
+        "enchanted forest party supplies",
+        "enchanted forest party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Bowling Party",
+      "keywords": [
+        "bowling themed party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Spooky Party",
+      "keywords": [
+        "spooky decorations party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Apple Party",
+      "keywords": [
+        "apple themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Ghouls Night Party",
+      "keywords": [
+        "ghouls night party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Cherry Cheetah Party",
+      "keywords": [
+        "cherry cheetah party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Adopt A Pony Party",
+      "keywords": [
+        "adopt a pony party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Rio Party",
+      "keywords": [
+        "rio themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Leopard Party",
+      "keywords": [
+        "leopard party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Goose Party",
+      "keywords": [
+        "goose party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "90s Party",
+      "keywords": [
+        "90s party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Pattern expansion from existing 70s/80s; keyword appears directly in sample."
+    },
+    {
+      "trend_name": "Baseball Party",
+      "keywords": [
+        "baseball backdrop for party",
+        "baseball theme party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Cheetah Party",
+      "keywords": [
+        "cheetah party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Chicken Themed Party",
+      "keywords": [
+        "chicken themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Puerto Rican Party",
+      "keywords": [
+        "puerto rican party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Las Vegas Party",
+      "keywords": [
+        "las vegas themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Nautical Theme Party",
+      "keywords": [
+        "nautical theme party supplies"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Eras Tour Party",
+      "keywords": [
+        "eras tour party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.5)"
+    },
+    {
+      "trend_name": "Hibachi Party",
+      "keywords": [
+        "hibachi party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Zombies Party",
+      "keywords": [
+        "zombies party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Witchy Party",
+      "keywords": [
+        "witchy party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: RISING tier with identifier"
+    },
+    {
+      "trend_name": "Unicorn Party",
+      "keywords": [
+        "unicorn bags for party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.8)"
+    },
+    {
+      "trend_name": "Margarita Party",
+      "keywords": [
+        "margarita party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.0)"
+    }
+  ],
+  "other_misc_trends": [
+    {
+      "trend_name": "Soccer Party",
+      "keywords": [
+        "soccer party favors for girls",
+        "soccer plates for party",
+        "soccer party favors for kids",
+        "soccer whistle party favor",
+        "soccer bubbles party favors",
+        "soccer coloring book party favor",
+        "soccer cups for party",
+        "soccer party favors",
+        "soccer drawstring bags party favors",
+        "soccer party games",
+        "soccer party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Merged soccer trends across categories; includes tableware, favors, games, and kids variants."
+    },
+    {
+      "trend_name": "Baseball Party",
+      "keywords": [
+        "baseball bags party favors",
+        "baseball party favors bags",
+        "baseball drip party favors",
+        "baseball drip party",
+        "baseball party plates and napkins",
+        "baseball party favors",
+        "baseball party tablecloth",
+        "baseball party favors for kids 8-12",
+        "baseball party decorations"
+      ],
+      "signal_strength": "high",
+      "can_produce": true,
+      "notes": "Merged baseball trends across categories; drip aesthetic keywords retained here except the shared 'ice cream drip baseball...' which was moved to Ice Cream Drip Party to prevent duplication."
+    },
+    {
+      "trend_name": "Volleyball Party",
+      "keywords": [
+        "volleyball party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Niche sports theme with potential for beach or summer events."
+    },
+    {
+      "trend_name": "Golf Party",
+      "keywords": [
+        "golf theme party decorations",
+        "golf themed party decorations",
+        "golf party decorations",
+        "golf party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged golf trends across categories; includes generic theme and decor/favors queries."
+    },
+    {
+      "trend_name": "Murder Mystery Party",
+      "keywords": [
+        "murder mystery party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Engaging theme for adult gatherings and team-building events."
+    },
+    {
+      "trend_name": "Retirement Celebration",
+      "keywords": [
+        "retirement party plates and napkins",
+        "retirement party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Merged retirement-related trends; includes tableware and decor intent."
+    },
+    {
+      "trend_name": "Bon Voyage/Farewell",
+      "keywords": [
+        "farewell decorations party",
+        "going away party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Common theme for sending off friends or colleagues."
+    },
+    {
+      "trend_name": "Housewarming Party",
+      "keywords": [
+        "housewarming party decorations",
+        "house warming decoration party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Essential for new homeowners, often includes gifts and decor."
+    },
+    {
+      "trend_name": "Pizza Party Theme",
+      "keywords": [
+        "pizza party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Fun and casual theme, especially for children's parties."
+    },
+    {
+      "trend_name": "Coastal Aesthetic",
+      "keywords": [
+        "coastal party decor"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Ideal for summer parties or beach-themed events."
+    },
+    {
+      "trend_name": "Cherry On Top Aesthetic",
+      "keywords": [
+        "cherry on top party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Whimsical and sweet theme suitable for birthdays or dessert parties."
+    },
+    {
+      "trend_name": "Video Game Party",
+      "keywords": [
+        "video game party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Appeals to gamers of all ages, especially popular with kids."
+    },
+    {
+      "trend_name": "Cheetah Print Party",
+      "keywords": [
+        "cheetah print party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Trendy and bold theme for fashion-forward celebrations."
+    },
+    {
+      "trend_name": "Adopt a Puppy Party",
+      "keywords": [
+        "adopt a puppy party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Cute and engaging theme for children's parties."
+    },
+    {
+      "trend_name": "Fall Party",
+      "keywords": [
+        "fall party decorations",
+        "fall party favors",
+        "fall party decor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Seasonal theme perfect for autumn gatherings and harvest festivals."
+    },
+    {
+      "trend_name": "Bow Theme Party",
+      "keywords": [
+        "bow party decorations",
+        "bow party favors",
+        "bow themed party decorations",
+        "bow decorations for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Elegant and versatile theme suitable for various occasions."
+    },
+    {
+      "trend_name": "Axolotl Party",
+      "keywords": [
+        "axolotl party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Unique and quirky theme gaining popularity among kids."
+    },
+    {
+      "trend_name": "No You Hang Up Party",
+      "keywords": [
+        "no you hang up party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Playful and nostalgic theme inspired by classic phone conversations."
+    },
+    {
+      "trend_name": "Wildflower Party",
+      "keywords": [
+        "wildflower party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Natural and rustic theme perfect for outdoor or garden events."
+    },
+    {
+      "trend_name": "Rainbow Party",
+      "keywords": [
+        "rainbow party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Colorful and joyful theme suitable for all ages and occasions."
+    },
+    {
+      "trend_name": "Space Party Favors",
+      "keywords": [
+        "space party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Favors-focused search cluster for space-themed parties; kept separate from 'Space Party' decorations keyword in aesthetic motifs to preserve uniqueness."
+    },
+    {
+      "trend_name": "Monster Truck Party",
+      "keywords": [
+        "monster truck party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Exciting theme for young fans of big trucks and racing."
+    },
+    {
+      "trend_name": "Cowgirl Party",
+      "keywords": [
+        "cowgirl party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Western-inspired theme with a feminine twist, popular for girls."
+    },
+    {
+      "trend_name": "Race Car Party",
+      "keywords": [
+        "race car party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Fast-paced theme ideal for young racing enthusiasts."
+    },
+    {
+      "trend_name": "Superhero Party",
+      "keywords": [
+        "superhero party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Evergreen theme with broad appeal for children and comic fans."
+    },
+    {
+      "trend_name": "Slime Party",
+      "keywords": [
+        "slime party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Messy and fun theme, especially popular with kids."
+    },
+    {
+      "trend_name": "Two Wild Party",
+      "keywords": [
+        "two wild party favors"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Playful theme for second birthdays, featuring wild animals."
+    },
+    {
+      "trend_name": "Boston Tea Party",
+      "keywords": [
+        "boston tea party shirt"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Doctor Party",
+      "keywords": [
+        "doctor party decorations"
+      ],
+      "signal_strength": "low",
+      "can_produce": true,
+      "notes": "Educational and fun theme for kids, encouraging role play and learning."
+    },
+    {
+      "trend_name": "Brown Party",
+      "keywords": [
+        "party woo brown balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Sunflower Party",
+      "keywords": [
+        "sunflower themed party decorations"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Auto-promoted: RISING tier with identifier. RISING tier keyword"
+    },
+    {
+      "trend_name": "Heart Party",
+      "keywords": [
+        "heart party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 58.8)"
+    },
+    {
+      "trend_name": "Party Bowls For Chips",
+      "keywords": [
+        "party bowls for chips"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 59.9)"
+    },
+    {
+      "trend_name": "Throne Chairs For Party Cheap",
+      "keywords": [
+        "throne chairs for party cheap"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 60.0)"
+    },
+    {
+      "trend_name": "Bowling Party",
+      "keywords": [
+        "bowling party favor bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.8)"
+    },
+    {
+      "trend_name": "Cone Party Hats",
+      "keywords": [
+        "cone party hats"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 55.2)"
+    },
+    {
+      "trend_name": "Sports Party",
+      "keywords": [
+        "sports party plates",
+        "sports party favor bags"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.5)"
+    },
+    {
+      "trend_name": "Disposable Placemats For Party",
+      "keywords": [
+        "disposable placemats for party"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 55.7)"
+    },
+    {
+      "trend_name": "Kids' Party",
+      "keywords": [
+        "kids' party balloons"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 60.7)"
+    },
+    {
+      "trend_name": "Candy Tubes Fillable Party Favor",
+      "keywords": [
+        "candy tubes fillable party favor"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 59.5)"
+    },
+    {
+      "trend_name": "40Th Party",
+      "keywords": [
+        "40th party favors"
+      ],
+      "signal_strength": "medium",
+      "can_produce": true,
+      "notes": "Rescued in final pass: WATCHING tier with BRAND_RELEVANT (score: 61.8)"
+    }
+  ]
+}
